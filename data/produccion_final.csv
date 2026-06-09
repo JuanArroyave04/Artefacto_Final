@@ -1,0 +1,1681 @@
+fecha,finca,zona,producto,cantidad_producida,unidad,costo_estimado,observacion,responsable
+2026-05-01,Santa Clara,occidente,huevos,75.59,unidades,49952.07,revision equipo,Jorge
+2026-05-02,La Pradera,sur,leche,40.69,litros,76636.48,revision equipo,Ana
+2026-05-03,El Progreso,oriente,leche,78.29,litros,147555.13,normal,Carlos
+2026-05-04,Los Arrayanes,oriente,maiz,275.66,kilos,393510.25,lluvia,Diego
+2026-05-05,Los Arrayanes,occidente,maiz,317.1,kilos,231930.81,lluvia,Ana
+2026-05-06,Monte Verde,oriente,maiz,202.47,kilos,250122.25,dato revisado,Luis
+2026-05-07,El Progreso,occidente,leche,50.04,litros,33820.92,dato revisado,Luis
+2026-05-08,Los Arrayanes,norte,huevos,134.69,unidades,263736.29,ajuste manual,Diego
+2026-05-09,La Esperanza,norte,huevos,126.61,unidades,238880.17,lluvia,Jorge
+2026-05-10,Santa Clara,norte,leche,56.13,litros,77430.3,normal,Luis
+2026-05-11,La Pradera,norte,huevos,54.51,unidades,61194.54,baja produccion,Ana
+2026-05-12,El Progreso,sur,leche,28.55,litros,39068.22,normal,Sofia
+2026-05-13,Los Arrayanes,occidente,huevos,71.58,unidades,140163.23,ajuste manual,Marta
+2026-05-14,Monte Verde,occidente,leche,73.17,litros,133185.53,revision equipo,Luis
+2026-05-15,Los Arrayanes,occidente,maiz,290.13,kilos,662496.02,ajuste manual,Sofia
+2026-05-16,Monte Verde,sur,huevos,59.54,unidades,129650.46,ajuste manual,Jorge
+2026-05-17,La Pradera,occidente,leche,52.76,litros,129384.58,lluvia,Marta
+2026-05-18,La Pradera,occidente,maiz,213.59,kilos,371761.3,baja produccion,Carlos
+2026-05-19,Monte Verde,norte,leche,67.61,litros,101779.05,dato revisado,Ana
+2026-05-20,Monte Verde,oriente,maiz,104.96,kilos,123201.9,lluvia,Jorge
+2026-05-21,El Progreso,occidente,maiz,259.59,kilos,275176.52,ajuste manual,Jorge
+2026-05-22,La Esperanza,oriente,leche,46.33,litros,87208.64,alta demanda,Jorge
+2026-05-23,Monte Verde,oriente,leche,60.76,litros,96899.44,alta demanda,Carlos
+2026-05-24,Monte Verde,occidente,yuca,78.71,kilos,155807.25,baja produccion,Luis
+2026-05-25,El Progreso,norte,leche,80.67,litros,201291.64,lluvia,Camila
+2026-05-26,La Esperanza,sur,leche,67.41,litros,86785.87,ajuste manual,Luis
+2026-05-27,El Progreso,norte,huevos,0,unidades,0.0,baja produccion,Jorge
+2026-05-28,Los Arrayanes,norte,yuca,74.19,kilos,104494.85,lluvia,Sofia
+2026-05-29,Monte Verde,sur,yuca,206.03,kilos,140381.38,alta demanda,Luis
+2026-05-30,El Progreso,occidente,huevos,171.72,unidades,178865.55,sin novedad,Ana
+2026-05-31,Monte Verde,occidente,yuca,54.46,kilos,59148.41,sin novedad,Camila
+2026-06-01,Los Arrayanes,norte,huevos,36.81,unidades,81691.03,dato revisado,Ana
+2026-06-02,El Progreso,norte,maiz,264.07,kilos,496983.7,revision equipo,Sofia
+2026-06-03,La Esperanza,norte,leche,78.65,litros,129290.31,baja produccion,Diego
+2026-06-04,Monte Verde,norte,yuca,143.85,kilos,344489.87,ajuste manual,Luis
+2026-06-05,La Pradera,sur,leche,40.76,litros,98710.31,dato revisado,Diego
+2026-06-06,La Esperanza,oriente,huevos,79.11,unidades,190882.11,dato revisado,Ana
+2026-06-07,La Esperanza,norte,yuca,236.61,kilos,570867.32,dato revisado,Marta
+2026-06-08,El Progreso,oriente,leche,0,litros,0.0,lluvia,Sofia
+2026-06-09,El Progreso,sur,yuca,135.85,kilos,275054.99,revision equipo,Ana
+2026-06-10,Santa Clara,sur,yuca,137.78,kilos,281383.82,baja produccion,Jorge
+2026-06-11,La Pradera,norte,leche,39.54,litros,65994.84,revision equipo,Jorge
+2026-06-12,La Esperanza,norte,huevos,0,unidades,0.0,revision equipo,Sofia
+2026-06-13,La Esperanza,oriente,huevos,125.42,unidades,136608.17,alta demanda,Marta
+2026-06-14,El Progreso,sur,maiz,123.29,kilos,160666.47,lluvia,Camila
+2026-06-15,La Esperanza,sur,maiz,311.39,kilos,567225.25,lluvia,Marta
+2026-06-16,Santa Clara,occidente,yuca,196.09,kilos,472251.28,alta demanda,Diego
+2026-06-17,El Progreso,occidente,leche,0,litros,0.0,ajuste manual,Sofia
+2026-06-18,Monte Verde,norte,maiz,254.45,kilos,174446.1,normal,Camila
+2026-06-19,Santa Clara,sur,yuca,0,kilos,0.0,alta demanda,Diego
+2026-06-20,Los Arrayanes,occidente,yuca,201.11,kilos,284747.55,normal,Sofia
+2026-06-21,La Esperanza,sur,huevos,0,unidades,0.0,baja produccion,Ana
+2026-06-22,Monte Verde,norte,maiz,233.78,kilos,324361.97,normal,Carlos
+2026-06-23,La Esperanza,oriente,yuca,115.66,kilos,128001.49,normal,Marta
+2026-06-24,El Progreso,oriente,yuca,223.85,kilos,178848.41,normal,Marta
+2026-06-25,La Pradera,sur,yuca,133.49,kilos,157490.07,normal,Diego
+2026-05-01,Los Arrayanes,norte,maiz,168.23,kilos,214490.73,ajuste manual,Marta
+2026-05-02,El Progreso,norte,maiz,233.37,kilos,429703.46,lluvia,Camila
+2026-05-03,Los Arrayanes,sur,maiz,129.96,kilos,136878.74,dato revisado,Jorge
+2026-05-04,El Progreso,sur,huevos,0,unidades,0.0,sin novedad,Marta
+2026-05-05,El Progreso,norte,leche,22.87,litros,19094.16,baja produccion,Ana
+2026-05-06,Los Arrayanes,occidente,yuca,114.26,kilos,112211.91,sin novedad,Sofia
+2026-05-07,La Pradera,occidente,maiz,214.49,kilos,200286.75,lluvia,Sofia
+2026-05-08,Los Arrayanes,occidente,yuca,79.89,kilos,188747.72,ajuste manual,Camila
+2026-05-09,El Progreso,occidente,leche,70.21,litros,99254.28,normal,Jorge
+2026-05-10,Los Arrayanes,oriente,yuca,219.32,kilos,384181.99,baja produccion,Marta
+2026-05-11,La Esperanza,norte,yuca,213.51,kilos,339963.51,revision equipo,Ana
+2026-05-12,El Progreso,occidente,leche,39.2,litros,74825.51,sin novedad,Luis
+2026-05-13,Los Arrayanes,occidente,maiz,308.56,kilos,358023.27,sin novedad,Carlos
+2026-05-14,Monte Verde,norte,maiz,278.89,kilos,310237.16,dato revisado,Marta
+2026-05-15,Monte Verde,oriente,maiz,244.38,kilos,437666.58,lluvia,Sofia
+2026-05-16,Santa Clara,occidente,maiz,118.62,kilos,224997.96,ajuste manual,Marta
+2026-05-17,Monte Verde,sur,leche,72.33,litros,167661.31,revision equipo,Camila
+2026-05-18,Santa Clara,oriente,yuca,184.42,kilos,268387.61,normal,Marta
+2026-05-19,La Pradera,oriente,yuca,206.67,kilos,428181.1,revision equipo,Diego
+2026-05-20,Santa Clara,oriente,leche,70.19,litros,66994.82,sin novedad,Sofia
+2026-05-21,El Progreso,norte,leche,0,litros,0.0,dato revisado,Carlos
+2026-05-22,La Pradera,oriente,huevos,69.06,unidades,158007.04,ajuste manual,Diego
+2026-05-23,Los Arrayanes,oriente,yuca,106.7,kilos,109083.51,sin novedad,Marta
+2026-05-24,El Progreso,norte,leche,69.61,litros,143047.58,sin novedad,Diego
+2026-05-25,El Progreso,sur,huevos,144.89,unidades,282993.35,revision equipo,Carlos
+2026-05-26,El Progreso,occidente,leche,41.24,litros,45344.81,normal,Sofia
+2026-05-27,La Pradera,norte,leche,53.62,litros,54668.6,dato revisado,Carlos
+2026-05-28,La Esperanza,occidente,leche,23.52,litros,50394.91,lluvia,Diego
+2026-05-29,Monte Verde,oriente,yuca,202.23,kilos,174516.83,revision equipo,Luis
+2026-05-30,El Progreso,occidente,maiz,306.78,kilos,222489.76,normal,Camila
+2026-05-31,La Esperanza,sur,leche,33.81,litros,44775.17,baja produccion,Luis
+2026-06-01,La Esperanza,norte,leche,84.3,litros,62862.7,dato revisado,Sofia
+2026-06-02,La Esperanza,occidente,yuca,50.23,kilos,44127.46,alta demanda,Ana
+2026-06-03,Monte Verde,occidente,yuca,63.42,kilos,132638.96,normal,Marta
+2026-06-04,La Pradera,oriente,leche,0,litros,0.0,normal,Jorge
+2026-06-05,El Progreso,sur,maiz,187.87,kilos,440162.53,dato revisado,Sofia
+2026-06-06,Santa Clara,occidente,yuca,158.11,kilos,104188.66,alta demanda,Diego
+2026-06-07,Los Arrayanes,oriente,yuca,229.61,kilos,206135.73,lluvia,Luis
+2026-06-08,Los Arrayanes,occidente,huevos,56.43,unidades,77941.48,lluvia,Marta
+2026-06-09,La Pradera,oriente,maiz,263.17,kilos,199962.82,revision equipo,Diego
+2026-06-10,Monte Verde,sur,huevos,160.27,unidades,239428.58,alta demanda,Ana
+2026-06-11,Santa Clara,oriente,yuca,237.39,kilos,198684.46,sin novedad,Ana
+2026-06-12,Monte Verde,occidente,yuca,77.18,kilos,172185.15,alta demanda,Luis
+2026-06-13,Monte Verde,sur,leche,78.87,litros,72770.73,sin novedad,Ana
+2026-06-14,El Progreso,norte,yuca,69.89,kilos,174039.81,sin novedad,Carlos
+2026-06-15,Monte Verde,oriente,maiz,132.68,kilos,171629.12,alta demanda,Ana
+2026-06-16,La Pradera,sur,maiz,84.93,kilos,121943.84,revision equipo,Jorge
+2026-06-17,El Progreso,sur,yuca,168.14,kilos,245952.8,alta demanda,Carlos
+2026-06-18,Monte Verde,sur,maiz,324.85,kilos,689658.33,sin novedad,Camila
+2026-06-19,La Pradera,sur,leche,56.71,litros,111762.64,sin novedad,Carlos
+2026-06-20,Santa Clara,oriente,huevos,87.25,unidades,217726.84,baja produccion,Carlos
+2026-06-21,La Esperanza,occidente,huevos,150.64,unidades,315533.8,alta demanda,Camila
+2026-06-22,Monte Verde,norte,yuca,205.93,kilos,459979.19,lluvia,Jorge
+2026-06-23,La Esperanza,oriente,huevos,133.96,unidades,207576.0,normal,Luis
+2026-06-24,Santa Clara,occidente,huevos,74.49,unidades,68079.33,sin novedad,Jorge
+2026-06-25,La Pradera,oriente,leche,72.68,litros,155371.8,ajuste manual,Ana
+2026-05-01,Santa Clara,sur,huevos,160.99,unidades,236386.13,ajuste manual,Sofia
+2026-05-02,Santa Clara,oriente,huevos,92.52,unidades,157431.65,alta demanda,Carlos
+2026-05-03,La Pradera,sur,maiz,156.35,kilos,207110.8,dato revisado,Carlos
+2026-05-04,La Pradera,norte,huevos,68.54,unidades,161357.21,dato revisado,Luis
+2026-05-05,Los Arrayanes,oriente,yuca,227.13,kilos,170775.89,revision equipo,Carlos
+2026-05-06,Los Arrayanes,occidente,leche,63.4,litros,95771.74,normal,Diego
+2026-05-07,El Progreso,occidente,maiz,269.87,kilos,634123.24,baja produccion,Camila
+2026-05-08,El Progreso,occidente,huevos,0,unidades,0.0,lluvia,Ana
+2026-05-09,Santa Clara,sur,leche,49.65,litros,118486.86,baja produccion,Marta
+2026-05-10,La Esperanza,norte,leche,58.0,litros,68433.8,ajuste manual,Sofia
+2026-05-11,Monte Verde,occidente,leche,41.28,litros,40649.54,dato revisado,Carlos
+2026-05-12,La Esperanza,occidente,huevos,110.51,unidades,231867.66,baja produccion,Ana
+2026-05-13,Monte Verde,occidente,leche,73.39,litros,110539.28,sin novedad,Marta
+2026-05-14,El Progreso,norte,huevos,99.14,unidades,170832.31,lluvia,Diego
+2026-05-15,Los Arrayanes,occidente,huevos,86.43,unidades,166333.55,lluvia,Sofia
+2026-05-16,La Pradera,oriente,leche,43.81,litros,33450.99,ajuste manual,Camila
+2026-05-17,El Progreso,sur,yuca,124.55,kilos,230415.98,ajuste manual,Carlos
+2026-05-18,Monte Verde,occidente,leche,26.75,litros,66590.31,ajuste manual,Marta
+2026-05-19,La Esperanza,sur,maiz,101.8,kilos,182098.36,lluvia,Sofia
+2026-05-20,El Progreso,oriente,maiz,139.41,kilos,158494.84,baja produccion,Camila
+2026-05-21,Monte Verde,sur,leche,72.22,litros,96716.0,alta demanda,Ana
+2026-05-22,Monte Verde,occidente,yuca,225.14,kilos,430326.04,revision equipo,Carlos
+2026-05-23,Monte Verde,oriente,huevos,106.83,unidades,195152.17,sin novedad,Carlos
+2026-05-24,Los Arrayanes,sur,maiz,191.94,kilos,468966.21,sin novedad,Marta
+2026-05-25,La Pradera,sur,maiz,190.62,kilos,409754.83,dato revisado,Camila
+2026-05-26,La Pradera,occidente,leche,44.94,litros,39039.42,dato revisado,Luis
+2026-05-27,Monte Verde,occidente,leche,39.78,litros,67330.42,dato revisado,Camila
+2026-05-28,Los Arrayanes,occidente,maiz,197.11,kilos,399154.08,dato revisado,Ana
+2026-05-29,La Esperanza,oriente,huevos,81.87,unidades,201043.84,sin novedad,Luis
+2026-05-30,Santa Clara,sur,huevos,59.55,unidades,117290.42,revision equipo,Ana
+2026-05-31,Santa Clara,sur,maiz,326.87,kilos,795579.36,baja produccion,Diego
+2026-06-01,La Pradera,occidente,maiz,283.82,kilos,493242.43,lluvia,Carlos
+2026-06-02,Monte Verde,occidente,maiz,131.72,kilos,92538.94,alta demanda,Marta
+2026-06-03,El Progreso,occidente,yuca,196.83,kilos,383900.02,ajuste manual,Marta
+2026-06-04,Santa Clara,sur,yuca,191.41,kilos,247798.04,lluvia,Marta
+2026-06-05,Monte Verde,sur,maiz,121.74,kilos,247850.05,ajuste manual,Ana
+2026-06-06,El Progreso,norte,yuca,85.26,kilos,177727.97,lluvia,Sofia
+2026-06-07,La Esperanza,occidente,huevos,110.11,unidades,124960.64,alta demanda,Diego
+2026-06-08,Monte Verde,oriente,maiz,84.67,kilos,149289.17,sin novedad,Jorge
+2026-06-09,La Esperanza,oriente,huevos,160.77,unidades,310676.52,normal,Carlos
+2026-06-10,Santa Clara,occidente,leche,51.79,litros,90206.09,normal,Carlos
+2026-06-11,Los Arrayanes,occidente,huevos,104.26,unidades,139266.48,normal,Ana
+2026-06-12,Monte Verde,oriente,yuca,128.69,kilos,109175.35,revision equipo,Sofia
+2026-06-13,Los Arrayanes,norte,leche,28.03,litros,63316.27,dato revisado,Carlos
+2026-06-14,El Progreso,oriente,huevos,70.71,unidades,106005.25,sin novedad,Diego
+2026-06-15,La Esperanza,occidente,leche,47.81,litros,83117.89,ajuste manual,Marta
+2026-06-16,El Progreso,occidente,yuca,249.44,kilos,590992.08,normal,Marta
+2026-06-17,La Pradera,norte,huevos,136.3,unidades,128123.12,baja produccion,Marta
+2026-06-18,Los Arrayanes,oriente,yuca,243.56,kilos,247801.13,ajuste manual,Ana
+2026-06-19,El Progreso,norte,leche,73.86,litros,92008.9,revision equipo,Ana
+2026-06-20,La Esperanza,occidente,yuca,236.53,kilos,358632.13,baja produccion,Marta
+2026-06-21,Monte Verde,occidente,maiz,224.61,kilos,281159.51,ajuste manual,Sofia
+2026-06-22,Monte Verde,norte,yuca,191.5,kilos,416891.25,ajuste manual,Marta
+2026-06-23,Santa Clara,norte,huevos,156.4,unidades,318204.59,sin novedad,Luis
+2026-06-24,La Esperanza,sur,leche,62.04,litros,152113.87,revision equipo,Luis
+2026-06-25,Santa Clara,norte,leche,58.36,litros,130590.22,ajuste manual,Luis
+2026-05-01,Los Arrayanes,occidente,huevos,176.46,unidades,128655.95,lluvia,Diego
+2026-05-02,Monte Verde,oriente,leche,47.91,litros,83135.3,alta demanda,Camila
+2026-05-03,Santa Clara,sur,yuca,197.15,kilos,438511.44,normal,Diego
+2026-05-04,Los Arrayanes,occidente,leche,43.37,litros,74590.49,alta demanda,Luis
+2026-05-05,Los Arrayanes,norte,leche,23.56,litros,37858.62,lluvia,Marta
+2026-05-06,El Progreso,norte,yuca,178.32,kilos,403464.49,normal,Ana
+2026-05-07,Los Arrayanes,sur,leche,80.37,litros,58686.01,normal,Camila
+2026-05-08,Los Arrayanes,norte,huevos,99.5,unidades,84571.93,baja produccion,Camila
+2026-05-09,La Pradera,norte,huevos,150.61,unidades,308377.85,baja produccion,Marta
+2026-05-10,Monte Verde,oriente,maiz,82.36,kilos,142713.68,sin novedad,Ana
+2026-05-11,El Progreso,occidente,leche,0,litros,0.0,normal,Ana
+2026-05-12,Los Arrayanes,norte,yuca,193.58,kilos,208580.81,ajuste manual,Jorge
+2026-05-13,La Esperanza,norte,maiz,145.44,kilos,191879.16,ajuste manual,Camila
+2026-05-14,El Progreso,oriente,leche,33.22,litros,49967.22,baja produccion,Sofia
+2026-05-15,Los Arrayanes,norte,yuca,87.22,kilos,217675.7,ajuste manual,Luis
+2026-05-16,El Progreso,oriente,leche,23.33,litros,26633.69,baja produccion,Ana
+2026-05-17,Santa Clara,sur,yuca,228.91,kilos,477071.34,ajuste manual,Ana
+2026-05-18,La Esperanza,occidente,huevos,44.35,unidades,46933.94,alta demanda,Camila
+2026-05-19,La Pradera,sur,huevos,0,unidades,0.0,ajuste manual,Camila
+2026-05-20,Los Arrayanes,occidente,huevos,59.43,unidades,138150.01,ajuste manual,Camila
+2026-05-21,Santa Clara,occidente,leche,27.73,litros,24746.55,sin novedad,Carlos
+2026-05-22,Santa Clara,occidente,leche,54.79,litros,117034.72,dato revisado,Sofia
+2026-05-23,Monte Verde,oriente,yuca,235.66,kilos,384172.72,dato revisado,Luis
+2026-05-24,Monte Verde,occidente,maiz,159.39,kilos,173879.95,sin novedad,Diego
+2026-05-25,La Esperanza,norte,maiz,195.48,kilos,431196.34,dato revisado,Camila
+2026-05-26,La Esperanza,oriente,leche,79.56,litros,68786.53,baja produccion,Ana
+2026-05-27,El Progreso,oriente,leche,81.4,litros,187572.84,ajuste manual,Jorge
+2026-05-28,La Esperanza,oriente,huevos,117.24,unidades,223619.86,alta demanda,Diego
+2026-05-29,Monte Verde,norte,yuca,59.28,kilos,67296.17,lluvia,Camila
+2026-05-30,La Esperanza,occidente,huevos,91.43,unidades,159072.02,alta demanda,Diego
+2026-05-31,La Pradera,oriente,maiz,118.97,kilos,91823.41,dato revisado,Luis
+2026-06-01,La Esperanza,occidente,leche,39.34,litros,40932.21,ajuste manual,Jorge
+2026-06-02,La Esperanza,sur,yuca,245.51,kilos,287204.82,sin novedad,Jorge
+2026-06-03,El Progreso,sur,yuca,228.17,kilos,446108.57,revision equipo,Diego
+2026-06-04,La Esperanza,sur,leche,83.2,litros,143115.97,normal,Luis
+2026-06-05,Monte Verde,norte,yuca,85.31,kilos,197892.19,lluvia,Ana
+2026-06-06,Santa Clara,occidente,yuca,203.33,kilos,203897.97,dato revisado,Carlos
+2026-06-07,La Pradera,oriente,maiz,85.19,kilos,65233.73,normal,Jorge
+2026-06-08,La Pradera,occidente,yuca,92.69,kilos,97303.9,sin novedad,Diego
+2026-06-09,El Progreso,sur,maiz,262.57,kilos,549279.2,lluvia,Carlos
+2026-06-10,La Pradera,sur,huevos,48.59,unidades,113756.48,sin novedad,Sofia
+2026-06-11,Santa Clara,oriente,yuca,197.56,kilos,332558.55,lluvia,Carlos
+2026-06-12,Los Arrayanes,oriente,leche,66.46,litros,64106.35,ajuste manual,Jorge
+2026-06-13,Monte Verde,occidente,maiz,197.49,kilos,182165.03,lluvia,Marta
+2026-06-14,Los Arrayanes,sur,yuca,221.92,kilos,303415.14,dato revisado,Diego
+2026-06-15,La Pradera,oriente,leche,27.03,litros,32198.16,normal,Marta
+2026-06-16,Los Arrayanes,oriente,yuca,168.8,kilos,126984.57,lluvia,Ana
+2026-06-17,La Esperanza,sur,leche,76.23,litros,165034.11,revision equipo,Ana
+2026-06-18,Los Arrayanes,sur,maiz,297.11,kilos,217612.2,alta demanda,Carlos
+2026-06-19,Santa Clara,occidente,leche,29.35,litros,24084.19,ajuste manual,Sofia
+2026-06-20,El Progreso,occidente,maiz,253.01,kilos,394558.39,alta demanda,Marta
+2026-06-21,La Pradera,norte,maiz,301.95,kilos,732678.72,normal,Camila
+2026-06-22,Santa Clara,norte,leche,56.31,litros,139767.18,alta demanda,Sofia
+2026-06-23,Santa Clara,norte,leche,63.76,litros,158749.18,ajuste manual,Camila
+2026-06-24,Monte Verde,norte,maiz,133.28,kilos,250725.62,revision equipo,Sofia
+2026-06-25,El Progreso,occidente,huevos,145.79,unidades,155159.06,dato revisado,Marta
+2026-05-01,La Esperanza,oriente,huevos,85.75,unidades,205899.24,lluvia,Ana
+2026-05-02,El Progreso,norte,leche,36.0,litros,57129.85,sin novedad,Diego
+2026-05-03,La Pradera,oriente,yuca,238.74,kilos,377469.26,lluvia,Camila
+2026-05-04,La Esperanza,occidente,maiz,213.11,kilos,283310.38,alta demanda,Luis
+2026-05-05,El Progreso,occidente,huevos,107.71,unidades,172916.0,ajuste manual,Marta
+2026-05-06,La Pradera,occidente,maiz,238.91,kilos,307308.29,revision equipo,Carlos
+2026-05-07,La Esperanza,occidente,maiz,319.97,kilos,549614.32,revision equipo,Luis
+2026-05-08,El Progreso,oriente,leche,46.14,litros,104431.18,revision equipo,Marta
+2026-05-09,Los Arrayanes,oriente,yuca,154.68,kilos,190153.32,revision equipo,Camila
+2026-05-10,Santa Clara,oriente,maiz,138.93,kilos,129468.48,lluvia,Camila
+2026-05-11,La Esperanza,oriente,huevos,34.75,unidades,59394.19,baja produccion,Luis
+2026-05-12,Monte Verde,occidente,leche,45.36,litros,86170.39,dato revisado,Luis
+2026-05-13,La Esperanza,sur,leche,39.45,litros,88869.66,normal,Diego
+2026-05-14,El Progreso,norte,leche,80.28,litros,64802.33,baja produccion,Carlos
+2026-05-15,Santa Clara,oriente,maiz,241.74,kilos,269062.35,lluvia,Luis
+2026-05-16,La Esperanza,sur,leche,51.68,litros,35518.82,alta demanda,Marta
+2026-05-17,Los Arrayanes,sur,maiz,247.87,kilos,609309.31,baja produccion,Marta
+2026-05-18,Santa Clara,sur,leche,69.36,litros,130986.33,baja produccion,Ana
+2026-05-19,Santa Clara,occidente,huevos,76.39,unidades,57359.99,ajuste manual,Jorge
+2026-05-20,Los Arrayanes,norte,leche,61.67,litros,89688.83,dato revisado,Carlos
+2026-05-21,La Esperanza,sur,huevos,80.47,unidades,140468.58,sin novedad,Jorge
+2026-05-22,Los Arrayanes,oriente,maiz,217.62,kilos,246549.37,dato revisado,Jorge
+2026-05-23,La Esperanza,norte,maiz,274.82,kilos,618443.37,sin novedad,Carlos
+2026-05-24,Santa Clara,norte,huevos,84.65,unidades,67888.85,normal,Jorge
+2026-05-25,El Progreso,sur,yuca,175.08,kilos,269549.88,sin novedad,Diego
+2026-05-26,Santa Clara,norte,yuca,149.53,kilos,286175.47,ajuste manual,Marta
+2026-05-27,El Progreso,occidente,maiz,209.1,kilos,397696.59,dato revisado,Carlos
+2026-05-28,Monte Verde,norte,maiz,213.33,kilos,320858.42,dato revisado,Jorge
+2026-05-29,La Esperanza,occidente,leche,36.14,litros,41831.28,baja produccion,Marta
+2026-05-30,Monte Verde,norte,yuca,96.16,kilos,93291.55,lluvia,Luis
+2026-05-31,Santa Clara,occidente,yuca,178.52,kilos,246424.73,baja produccion,Carlos
+2026-06-01,Los Arrayanes,occidente,huevos,163.81,unidades,356505.71,baja produccion,Luis
+2026-06-02,La Pradera,norte,leche,68.07,litros,118822.41,alta demanda,Jorge
+2026-06-03,Los Arrayanes,oriente,huevos,62.31,unidades,71374.55,revision equipo,Ana
+2026-06-04,Los Arrayanes,sur,maiz,306.95,kilos,546022.85,alta demanda,Carlos
+2026-06-05,Los Arrayanes,sur,huevos,45.5,unidades,37993.06,alta demanda,Ana
+2026-06-06,Santa Clara,norte,huevos,115.96,unidades,194545.75,sin novedad,Sofia
+2026-06-07,La Pradera,sur,huevos,71.39,unidades,138948.81,alta demanda,Ana
+2026-06-08,El Progreso,sur,maiz,299.36,kilos,716488.74,lluvia,Carlos
+2026-06-09,La Esperanza,oriente,maiz,199.61,kilos,143797.79,revision equipo,Sofia
+2026-06-10,La Esperanza,norte,leche,46.29,litros,62789.86,sin novedad,Camila
+2026-06-11,Santa Clara,oriente,leche,49.45,litros,36777.73,normal,Camila
+2026-06-12,Los Arrayanes,norte,huevos,56.69,unidades,129268.27,alta demanda,Sofia
+2026-06-13,Monte Verde,norte,leche,24.42,litros,38320.17,alta demanda,Camila
+2026-06-14,El Progreso,oriente,huevos,42.23,unidades,97839.08,dato revisado,Diego
+2026-06-15,Monte Verde,occidente,huevos,147.06,unidades,121155.07,revision equipo,Jorge
+2026-06-16,La Pradera,norte,huevos,125.03,unidades,269807.56,lluvia,Sofia
+2026-06-17,La Esperanza,sur,huevos,168.56,unidades,280716.76,revision equipo,Sofia
+2026-06-18,La Pradera,norte,maiz,301.38,kilos,472938.6,ajuste manual,Carlos
+2026-06-19,La Pradera,oriente,leche,48.75,litros,68000.94,sin novedad,Ana
+2026-06-20,El Progreso,sur,yuca,175.1,kilos,435212.7,sin novedad,Ana
+2026-06-21,Los Arrayanes,occidente,maiz,125.17,kilos,309560.12,normal,Camila
+2026-06-22,Santa Clara,sur,maiz,196.16,kilos,214009.13,baja produccion,Diego
+2026-06-23,El Progreso,occidente,maiz,287.36,kilos,515349.87,alta demanda,Diego
+2026-06-24,Monte Verde,sur,leche,66.92,litros,164998.59,revision equipo,Marta
+2026-06-25,La Esperanza,occidente,huevos,189.01,unidades,207738.49,ajuste manual,Carlos
+2026-05-01,Monte Verde,oriente,leche,28.2,litros,19127.47,normal,Carlos
+2026-05-02,La Esperanza,occidente,leche,42.68,litros,101593.73,alta demanda,Sofia
+2026-05-03,Los Arrayanes,occidente,yuca,147.85,kilos,195437.09,sin novedad,Diego
+2026-05-04,Monte Verde,oriente,leche,53.15,litros,114792.14,normal,Marta
+2026-05-05,Santa Clara,oriente,maiz,147.43,kilos,363675.7,alta demanda,Sofia
+2026-05-06,La Esperanza,oriente,leche,30.66,litros,34552.79,baja produccion,Diego
+2026-05-07,Monte Verde,occidente,leche,46.11,litros,43987.06,lluvia,Marta
+2026-05-08,El Progreso,occidente,leche,29.94,litros,28714.94,alta demanda,Camila
+2026-05-09,La Esperanza,sur,leche,78.94,litros,95703.49,ajuste manual,Diego
+2026-05-10,Santa Clara,norte,maiz,131.2,kilos,146017.28,alta demanda,Marta
+2026-05-11,Los Arrayanes,norte,leche,70.77,litros,76164.51,normal,Ana
+2026-05-12,La Esperanza,norte,maiz,182.77,kilos,223840.08,ajuste manual,Jorge
+2026-05-13,La Pradera,oriente,maiz,107.01,kilos,158486.74,baja produccion,Sofia
+2026-05-14,Los Arrayanes,norte,huevos,87.64,unidades,123201.63,normal,Carlos
+2026-05-15,Monte Verde,oriente,huevos,122.27,unidades,244738.64,revision equipo,Luis
+2026-05-16,La Pradera,sur,yuca,113.98,kilos,250768.23,ajuste manual,Luis
+2026-05-17,Santa Clara,occidente,yuca,95.08,kilos,128602.33,dato revisado,Ana
+2026-05-18,La Esperanza,norte,maiz,264.95,kilos,267070.3,sin novedad,Ana
+2026-05-19,Los Arrayanes,sur,leche,30.82,litros,57071.17,ajuste manual,Camila
+2026-05-20,Los Arrayanes,occidente,huevos,49.21,unidades,122372.54,alta demanda,Ana
+2026-05-21,Monte Verde,occidente,huevos,133.0,unidades,147090.09,ajuste manual,Ana
+2026-05-22,Monte Verde,norte,yuca,179.35,kilos,272232.22,normal,Sofia
+2026-05-23,Monte Verde,occidente,maiz,151.07,kilos,201186.28,lluvia,Marta
+2026-05-24,La Esperanza,occidente,leche,0,litros,0.0,lluvia,Luis
+2026-05-25,Monte Verde,norte,maiz,81.12,kilos,145293.28,normal,Luis
+2026-05-26,Monte Verde,oriente,huevos,170.57,unidades,253818.79,alta demanda,Carlos
+2026-05-27,La Esperanza,norte,leche,36.38,litros,66327.83,ajuste manual,Carlos
+2026-05-28,Los Arrayanes,sur,yuca,228.81,kilos,285391.24,dato revisado,Luis
+2026-05-29,La Esperanza,norte,yuca,143.5,kilos,119514.1,sin novedad,Marta
+2026-05-30,El Progreso,norte,leche,55.48,litros,109812.36,sin novedad,Luis
+2026-05-31,La Esperanza,occidente,maiz,290.15,kilos,525315.21,dato revisado,Sofia
+2026-06-01,La Esperanza,occidente,leche,73.9,litros,148672.81,normal,Ana
+2026-06-02,La Esperanza,sur,huevos,73.53,unidades,113685.07,baja produccion,Carlos
+2026-06-03,La Pradera,sur,leche,83.41,litros,83089.36,alta demanda,Ana
+2026-06-04,El Progreso,norte,maiz,141.17,kilos,322603.76,lluvia,Sofia
+2026-06-05,Monte Verde,oriente,huevos,102.51,unidades,124627.91,alta demanda,Luis
+2026-06-06,La Pradera,norte,leche,27.91,litros,25868.65,normal,Camila
+2026-06-07,Santa Clara,oriente,yuca,71.19,kilos,113194.64,dato revisado,Diego
+2026-06-08,La Esperanza,sur,huevos,165.87,unidades,135192.27,dato revisado,Luis
+2026-06-09,El Progreso,sur,maiz,150.12,kilos,160030.08,lluvia,Luis
+2026-06-10,Los Arrayanes,oriente,leche,27.77,litros,49528.26,alta demanda,Camila
+2026-06-11,La Pradera,oriente,huevos,64.49,unidades,54299.77,dato revisado,Marta
+2026-06-12,Monte Verde,norte,yuca,114.01,kilos,187439.5,sin novedad,Luis
+2026-06-13,La Esperanza,oriente,leche,83.76,litros,76277.72,dato revisado,Ana
+2026-06-14,Monte Verde,oriente,maiz,323.94,kilos,727948.76,revision equipo,Luis
+2026-06-15,Santa Clara,occidente,leche,63.21,litros,140738.53,alta demanda,Marta
+2026-06-16,El Progreso,norte,huevos,187.81,unidades,389401.93,normal,Ana
+2026-06-17,El Progreso,occidente,yuca,53.26,kilos,113225.35,dato revisado,Jorge
+2026-06-18,Los Arrayanes,occidente,maiz,90.15,kilos,176857.94,baja produccion,Sofia
+2026-06-19,Los Arrayanes,occidente,yuca,123.85,kilos,220036.47,lluvia,Ana
+2026-06-20,La Esperanza,norte,huevos,106.42,unidades,136776.61,baja produccion,Marta
+2026-06-21,Monte Verde,sur,yuca,75.65,kilos,189080.61,ajuste manual,Carlos
+2026-06-22,Santa Clara,oriente,leche,61.66,litros,87670.27,sin novedad,Ana
+2026-06-23,Santa Clara,sur,leche,60.45,litros,102815.62,revision equipo,Diego
+2026-06-24,Monte Verde,occidente,maiz,175.33,kilos,251594.64,normal,Luis
+2026-06-25,La Pradera,sur,huevos,189.78,unidades,327337.54,revision equipo,Ana
+2026-05-01,La Esperanza,sur,leche,64.99,litros,55698.31,ajuste manual,Ana
+2026-05-02,Monte Verde,occidente,yuca,190.01,kilos,455136.61,ajuste manual,Camila
+2026-05-03,Monte Verde,norte,leche,35.1,litros,36991.43,baja produccion,Jorge
+2026-05-04,El Progreso,oriente,leche,57.8,litros,80482.68,dato revisado,Camila
+2026-05-05,Santa Clara,oriente,leche,67.4,litros,52771.67,ajuste manual,Marta
+2026-05-06,La Pradera,sur,maiz,182.32,kilos,452552.56,lluvia,Diego
+2026-05-07,Los Arrayanes,oriente,maiz,102.67,kilos,196459.38,lluvia,Sofia
+2026-05-08,La Pradera,oriente,yuca,176.89,kilos,363865.46,lluvia,Diego
+2026-05-09,Monte Verde,occidente,leche,55.85,litros,100055.85,alta demanda,Marta
+2026-05-10,Monte Verde,sur,maiz,137.36,kilos,117739.39,baja produccion,Ana
+2026-05-11,Los Arrayanes,oriente,maiz,272.48,kilos,637027.91,lluvia,Ana
+2026-05-12,Monte Verde,oriente,yuca,212.49,kilos,472346.2,sin novedad,Diego
+2026-05-13,Los Arrayanes,norte,yuca,155.44,kilos,108645.17,baja produccion,Camila
+2026-05-14,La Esperanza,sur,maiz,106.0,kilos,164205.91,revision equipo,Diego
+2026-05-15,La Pradera,sur,maiz,89.6,kilos,138802.95,sin novedad,Camila
+2026-05-16,Monte Verde,sur,maiz,237.01,kilos,240827.07,baja produccion,Camila
+2026-05-17,El Progreso,norte,yuca,148.14,kilos,212048.27,baja produccion,Diego
+2026-05-18,Monte Verde,oriente,maiz,146.82,kilos,207092.29,revision equipo,Sofia
+2026-05-19,El Progreso,norte,huevos,67.13,unidades,159893.52,baja produccion,Ana
+2026-05-20,El Progreso,sur,maiz,302.21,kilos,372215.03,alta demanda,Carlos
+2026-05-21,Monte Verde,sur,maiz,263.73,kilos,232620.33,baja produccion,Ana
+2026-05-22,Monte Verde,oriente,yuca,103.4,kilos,135583.42,alta demanda,Luis
+2026-05-23,La Pradera,occidente,huevos,82.14,unidades,190391.17,sin novedad,Sofia
+2026-05-24,Monte Verde,sur,maiz,109.79,kilos,257088.73,revision equipo,Diego
+2026-05-25,Monte Verde,oriente,maiz,307.98,kilos,465839.86,lluvia,Carlos
+2026-05-26,La Pradera,oriente,huevos,94.88,unidades,76719.76,ajuste manual,Carlos
+2026-05-27,Los Arrayanes,norte,yuca,146.85,kilos,362312.45,dato revisado,Luis
+2026-05-28,Monte Verde,sur,leche,69.62,litros,127699.38,baja produccion,Camila
+2026-05-29,Monte Verde,sur,leche,53.91,litros,55340.64,sin novedad,Carlos
+2026-05-30,La Pradera,occidente,yuca,158.67,kilos,216687.31,ajuste manual,Jorge
+2026-05-31,La Esperanza,occidente,yuca,67.13,kilos,134547.28,normal,Camila
+2026-06-01,La Esperanza,norte,yuca,92.66,kilos,86417.78,ajuste manual,Jorge
+2026-06-02,La Esperanza,occidente,yuca,192.6,kilos,364405.13,alta demanda,Marta
+2026-06-03,La Pradera,sur,maiz,181.59,kilos,193373.62,normal,Diego
+2026-06-04,La Pradera,occidente,yuca,122.59,kilos,267628.64,alta demanda,Jorge
+2026-06-05,Santa Clara,occidente,leche,38.35,litros,36397.8,sin novedad,Jorge
+2026-06-06,Monte Verde,occidente,maiz,318.42,kilos,549473.52,sin novedad,Ana
+2026-06-07,El Progreso,occidente,maiz,301.07,kilos,371886.2,revision equipo,Diego
+2026-06-08,Santa Clara,oriente,yuca,84.41,kilos,56674.75,baja produccion,Marta
+2026-06-09,La Pradera,sur,maiz,228.38,kilos,224685.44,sin novedad,Marta
+2026-06-10,Los Arrayanes,oriente,yuca,141.16,kilos,276711.16,ajuste manual,Luis
+2026-06-11,Santa Clara,norte,leche,30.14,litros,66872.53,normal,Diego
+2026-06-12,El Progreso,sur,maiz,88.32,kilos,191075.49,revision equipo,Marta
+2026-06-13,La Esperanza,sur,huevos,149.2,unidades,227295.87,sin novedad,Marta
+2026-06-14,La Pradera,sur,maiz,0,kilos,0.0,alta demanda,Jorge
+2026-06-15,La Pradera,oriente,yuca,77.44,kilos,116253.36,ajuste manual,Marta
+2026-06-16,Santa Clara,occidente,yuca,192.15,kilos,255468.19,alta demanda,Carlos
+2026-06-17,El Progreso,oriente,yuca,167.62,kilos,198075.03,baja produccion,Jorge
+2026-06-18,Santa Clara,sur,yuca,199.09,kilos,356279.81,baja produccion,Luis
+2026-06-19,Santa Clara,oriente,maiz,237.97,kilos,424479.61,ajuste manual,Ana
+2026-06-20,La Esperanza,oriente,huevos,119.68,unidades,119596.86,dato revisado,Carlos
+2026-06-21,Los Arrayanes,norte,maiz,232.41,kilos,566739.78,dato revisado,Carlos
+2026-06-22,Los Arrayanes,oriente,leche,76.62,litros,55888.09,baja produccion,Camila
+2026-06-23,El Progreso,oriente,yuca,149.42,kilos,239518.92,revision equipo,Sofia
+2026-06-24,Monte Verde,occidente,maiz,155.44,kilos,199099.1,alta demanda,Luis
+2026-06-25,Monte Verde,sur,huevos,189.35,unidades,468964.09,dato revisado,Ana
+2026-05-01,Los Arrayanes,sur,leche,27.33,litros,18770.84,alta demanda,Ana
+2026-05-02,La Esperanza,sur,yuca,234.41,kilos,322936.4,alta demanda,Marta
+2026-05-03,El Progreso,sur,huevos,51.95,unidades,94221.75,sin novedad,Ana
+2026-05-04,La Pradera,occidente,leche,82.99,litros,191906.13,normal,Camila
+2026-05-05,La Pradera,occidente,leche,40.31,litros,74050.09,alta demanda,Jorge
+2026-05-06,La Esperanza,norte,yuca,198.78,kilos,472612.71,baja produccion,Jorge
+2026-05-07,La Esperanza,oriente,yuca,116.51,kilos,112989.98,revision equipo,Ana
+2026-05-08,La Esperanza,occidente,huevos,188.31,unidades,185035.02,revision equipo,Sofia
+2026-05-09,El Progreso,occidente,yuca,172.34,kilos,202049.73,sin novedad,Ana
+2026-05-10,La Pradera,oriente,maiz,309.92,kilos,410302.2,dato revisado,Diego
+2026-05-11,El Progreso,oriente,yuca,193.93,kilos,309523.1,revision equipo,Diego
+2026-05-12,La Esperanza,oriente,leche,26.64,litros,34057.63,ajuste manual,Ana
+2026-05-13,Monte Verde,norte,yuca,224.17,kilos,279042.22,alta demanda,Carlos
+2026-05-14,Monte Verde,norte,yuca,82.65,kilos,91204.33,alta demanda,Diego
+2026-05-15,La Pradera,norte,yuca,74.32,kilos,176796.86,lluvia,Ana
+2026-05-16,Santa Clara,occidente,leche,61.73,litros,98443.34,baja produccion,Camila
+2026-05-17,La Pradera,oriente,yuca,63.24,kilos,73436.51,lluvia,Jorge
+2026-05-18,Monte Verde,oriente,leche,26.74,litros,65389.16,revision equipo,Ana
+2026-05-19,El Progreso,norte,huevos,61.75,unidades,94450.81,ajuste manual,Carlos
+2026-05-20,Monte Verde,norte,leche,42.78,litros,85774.09,alta demanda,Carlos
+2026-05-21,La Esperanza,sur,maiz,148.61,kilos,243226.41,dato revisado,Jorge
+2026-05-22,El Progreso,norte,maiz,89.03,kilos,142961.28,baja produccion,Luis
+2026-05-23,La Pradera,norte,maiz,135.95,kilos,162791.93,ajuste manual,Carlos
+2026-05-24,Los Arrayanes,oriente,yuca,66.39,kilos,64932.73,baja produccion,Sofia
+2026-05-25,La Esperanza,occidente,yuca,200.96,kilos,249648.8,alta demanda,Carlos
+2026-05-26,Monte Verde,occidente,huevos,91.43,unidades,105815.97,revision equipo,Sofia
+2026-05-27,El Progreso,norte,leche,61.79,litros,79541.76,lluvia,Jorge
+2026-05-28,Monte Verde,oriente,huevos,35.9,unidades,30275.46,baja produccion,Diego
+2026-05-29,Santa Clara,sur,huevos,156.21,unidades,133852.04,baja produccion,Marta
+2026-05-30,El Progreso,oriente,leche,27.85,litros,51706.74,revision equipo,Jorge
+2026-05-31,La Esperanza,oriente,yuca,137.22,kilos,178724.81,normal,Jorge
+2026-06-01,La Esperanza,sur,maiz,87.24,kilos,125650.17,dato revisado,Sofia
+2026-06-02,Monte Verde,occidente,maiz,328.66,kilos,471546.76,normal,Ana
+2026-06-03,La Pradera,norte,yuca,147.11,kilos,360427.49,normal,Camila
+2026-06-04,Monte Verde,occidente,huevos,102.9,unidades,240000.83,ajuste manual,Jorge
+2026-06-05,Monte Verde,norte,yuca,100.07,kilos,209841.3,baja produccion,Jorge
+2026-06-06,El Progreso,oriente,huevos,100.06,unidades,214170.51,revision equipo,Sofia
+2026-06-07,La Pradera,norte,yuca,71.54,kilos,114952.54,normal,Diego
+2026-06-08,Santa Clara,norte,huevos,108.89,unidades,189420.17,sin novedad,Sofia
+2026-06-09,El Progreso,occidente,maiz,212.52,kilos,234427.26,lluvia,Marta
+2026-06-10,La Pradera,oriente,leche,23.47,litros,55669.77,revision equipo,Jorge
+2026-06-11,Los Arrayanes,occidente,leche,35.78,litros,87551.61,sin novedad,Luis
+2026-06-12,Santa Clara,occidente,huevos,68.52,unidades,121936.71,revision equipo,Diego
+2026-06-13,Monte Verde,sur,maiz,260.59,kilos,402072.16,baja produccion,Ana
+2026-06-14,Monte Verde,oriente,maiz,111.07,kilos,128604.46,normal,Jorge
+2026-06-15,Los Arrayanes,occidente,huevos,189.01,unidades,468526.53,normal,Marta
+2026-06-16,Santa Clara,norte,huevos,0,unidades,0.0,dato revisado,Camila
+2026-06-17,Santa Clara,norte,maiz,317.72,kilos,598739.49,dato revisado,Jorge
+2026-06-18,Los Arrayanes,occidente,yuca,119.02,kilos,128757.04,normal,Ana
+2026-06-19,Los Arrayanes,occidente,huevos,189.31,unidades,162355.88,alta demanda,Diego
+2026-06-20,La Esperanza,oriente,maiz,130.39,kilos,285740.98,sin novedad,Jorge
+2026-06-21,Monte Verde,sur,leche,41.65,litros,49340.66,lluvia,Luis
+2026-06-22,Monte Verde,sur,yuca,91.44,kilos,124418.79,alta demanda,Carlos
+2026-06-23,La Esperanza,norte,huevos,69.74,unidades,50972.18,baja produccion,Jorge
+2026-06-24,Monte Verde,sur,maiz,185.31,kilos,427897.88,ajuste manual,Marta
+2026-06-25,La Esperanza,sur,huevos,87.21,unidades,189304.07,baja produccion,Marta
+2026-05-01,La Esperanza,oriente,yuca,85.41,kilos,144076.91,alta demanda,Luis
+2026-05-02,La Esperanza,sur,maiz,296.1,kilos,310478.48,alta demanda,Jorge
+2026-05-03,Monte Verde,oriente,yuca,155.21,kilos,277635.59,lluvia,Ana
+2026-05-04,El Progreso,norte,maiz,119.73,kilos,80608.7,normal,Diego
+2026-05-05,Santa Clara,occidente,maiz,152.22,kilos,226931.53,alta demanda,Carlos
+2026-05-06,Monte Verde,sur,yuca,62.12,kilos,102957.27,normal,Diego
+2026-05-07,Monte Verde,oriente,huevos,62.81,unidades,108842.26,ajuste manual,Carlos
+2026-05-08,El Progreso,occidente,huevos,109.68,unidades,188300.55,dato revisado,Luis
+2026-05-09,Monte Verde,occidente,maiz,292.92,kilos,259109.56,ajuste manual,Sofia
+2026-05-10,Los Arrayanes,sur,yuca,53.9,kilos,104496.06,normal,Marta
+2026-05-11,El Progreso,norte,maiz,316.66,kilos,724544.12,sin novedad,Marta
+2026-05-12,Los Arrayanes,sur,leche,51.27,litros,46484.98,revision equipo,Diego
+2026-05-13,Santa Clara,sur,maiz,172.84,kilos,295960.24,dato revisado,Diego
+2026-05-14,Los Arrayanes,norte,leche,55.08,litros,121475.44,baja produccion,Diego
+2026-05-15,La Esperanza,norte,leche,38.43,litros,46581.39,baja produccion,Luis
+2026-05-16,Los Arrayanes,norte,huevos,116.89,unidades,271159.18,baja produccion,Sofia
+2026-05-17,La Pradera,oriente,yuca,96.43,kilos,169511.34,baja produccion,Ana
+2026-05-18,Santa Clara,occidente,yuca,128.86,kilos,102587.02,normal,Sofia
+2026-05-19,Santa Clara,occidente,leche,52.91,litros,127664.62,dato revisado,Sofia
+2026-05-20,Los Arrayanes,norte,huevos,33.83,unidades,47567.71,revision equipo,Jorge
+2026-05-21,La Pradera,oriente,yuca,148.9,kilos,119300.23,revision equipo,Carlos
+2026-05-22,La Esperanza,oriente,yuca,171.71,kilos,277289.06,alta demanda,Diego
+2026-05-23,Santa Clara,oriente,huevos,0,unidades,0.0,baja produccion,Sofia
+2026-05-24,Los Arrayanes,sur,huevos,164.94,unidades,247945.26,ajuste manual,Camila
+2026-05-25,La Pradera,norte,maiz,224.74,kilos,243818.61,sin novedad,Luis
+2026-05-26,La Esperanza,sur,maiz,287.89,kilos,560084.45,sin novedad,Ana
+2026-05-27,Los Arrayanes,oriente,maiz,212.45,kilos,176135.24,dato revisado,Marta
+2026-05-28,Santa Clara,sur,maiz,304.75,kilos,709347.33,revision equipo,Diego
+2026-05-29,El Progreso,norte,yuca,219.23,kilos,305942.92,revision equipo,Camila
+2026-05-30,Santa Clara,occidente,huevos,166.78,unidades,186395.25,ajuste manual,Diego
+2026-05-31,Los Arrayanes,oriente,huevos,164.52,unidades,137724.47,normal,Sofia
+2026-06-01,Los Arrayanes,occidente,yuca,184.79,kilos,139438.31,sin novedad,Carlos
+2026-06-02,Los Arrayanes,norte,leche,77.01,litros,179907.21,sin novedad,Jorge
+2026-06-03,El Progreso,occidente,yuca,160.48,kilos,381742.81,revision equipo,Jorge
+2026-06-04,El Progreso,occidente,huevos,130.72,unidades,306476.79,dato revisado,Camila
+2026-06-05,La Esperanza,oriente,yuca,229.54,kilos,287874.4,lluvia,Carlos
+2026-06-06,Los Arrayanes,sur,yuca,203.13,kilos,268351.81,dato revisado,Jorge
+2026-06-07,Monte Verde,sur,huevos,74.42,unidades,101809.59,normal,Jorge
+2026-06-08,El Progreso,sur,maiz,292.11,kilos,633119.82,revision equipo,Carlos
+2026-06-09,La Esperanza,oriente,leche,35.06,litros,22800.71,ajuste manual,Camila
+2026-06-10,La Esperanza,sur,maiz,106.4,kilos,136320.77,alta demanda,Luis
+2026-06-11,El Progreso,occidente,leche,29.73,litros,32728.78,alta demanda,Sofia
+2026-06-12,La Esperanza,sur,yuca,124.84,kilos,264170.67,ajuste manual,Marta
+2026-06-13,La Pradera,occidente,leche,55.39,litros,66880.04,baja produccion,Sofia
+2026-06-14,Santa Clara,occidente,yuca,68.58,kilos,79352.93,ajuste manual,Carlos
+2026-06-15,El Progreso,sur,maiz,127.31,kilos,218902.74,alta demanda,Luis
+2026-06-16,Santa Clara,oriente,huevos,52.32,unidades,108755.98,sin novedad,Jorge
+2026-06-17,La Pradera,occidente,huevos,0,unidades,0.0,alta demanda,Marta
+2026-06-18,Los Arrayanes,occidente,yuca,86.02,kilos,199685.57,revision equipo,Luis
+2026-06-19,La Esperanza,occidente,huevos,41.17,unidades,82967.58,alta demanda,Camila
+2026-06-20,Santa Clara,sur,leche,72.11,litros,114317.75,baja produccion,Marta
+2026-06-21,La Pradera,oriente,yuca,131.58,kilos,223625.3,sin novedad,Camila
+2026-06-22,Santa Clara,oriente,maiz,165.14,kilos,240972.0,sin novedad,Marta
+2026-06-23,La Esperanza,occidente,huevos,160.92,unidades,378090.46,ajuste manual,Luis
+2026-06-24,La Esperanza,sur,leche,48.47,litros,114752.17,lluvia,Carlos
+2026-06-25,Santa Clara,occidente,huevos,176.71,unidades,352538.29,baja produccion,Diego
+2026-05-01,El Progreso,sur,yuca,232.54,kilos,202650.48,normal,Diego
+2026-05-02,Santa Clara,occidente,yuca,90.6,kilos,108461.16,revision equipo,Luis
+2026-05-03,La Esperanza,norte,yuca,89.43,kilos,125147.77,lluvia,Jorge
+2026-05-04,Santa Clara,occidente,leche,41.82,litros,29944.55,sin novedad,Camila
+2026-05-05,El Progreso,oriente,maiz,104.85,kilos,116567.14,revision equipo,Camila
+2026-05-06,Los Arrayanes,sur,huevos,73.14,unidades,170542.67,ajuste manual,Luis
+2026-05-07,La Pradera,sur,leche,52.29,litros,74313.19,normal,Diego
+2026-05-08,Los Arrayanes,norte,leche,22.46,litros,45826.33,alta demanda,Marta
+2026-05-09,La Esperanza,norte,leche,47.09,litros,44957.87,ajuste manual,Luis
+2026-05-10,La Esperanza,norte,leche,40.18,litros,45816.61,alta demanda,Carlos
+2026-05-11,El Progreso,occidente,maiz,158.18,kilos,386711.64,sin novedad,Camila
+2026-05-12,El Progreso,oriente,maiz,192.28,kilos,440768.58,ajuste manual,Carlos
+2026-05-13,La Pradera,norte,leche,45.58,litros,94437.29,ajuste manual,Diego
+2026-05-14,Los Arrayanes,sur,yuca,86.42,kilos,101675.41,sin novedad,Luis
+2026-05-15,Santa Clara,oriente,leche,49.51,litros,79224.92,alta demanda,Sofia
+2026-05-16,Santa Clara,sur,leche,36.59,litros,28340.99,alta demanda,Jorge
+2026-05-17,La Esperanza,norte,yuca,194.03,kilos,152136.7,ajuste manual,Carlos
+2026-05-18,La Esperanza,occidente,yuca,131.3,kilos,144097.35,normal,Ana
+2026-05-19,La Pradera,sur,leche,58.97,litros,106087.66,normal,Diego
+2026-05-20,Los Arrayanes,oriente,yuca,231.98,kilos,489252.66,revision equipo,Marta
+2026-05-21,Monte Verde,occidente,maiz,169.91,kilos,379234.96,lluvia,Luis
+2026-05-22,La Esperanza,oriente,huevos,144.99,unidades,356890.88,sin novedad,Camila
+2026-05-23,La Esperanza,oriente,huevos,72.81,unidades,52252.32,sin novedad,Sofia
+2026-05-24,La Pradera,occidente,leche,42.79,litros,68162.09,baja produccion,Luis
+2026-05-25,La Pradera,oriente,huevos,130.03,unidades,84922.22,alta demanda,Sofia
+2026-05-26,La Esperanza,oriente,yuca,159.69,kilos,165459.61,ajuste manual,Carlos
+2026-05-27,Santa Clara,norte,maiz,180.45,kilos,242281.27,lluvia,Carlos
+2026-05-28,Santa Clara,norte,leche,62.36,litros,124708.17,ajuste manual,Jorge
+2026-05-29,Santa Clara,oriente,yuca,140.05,kilos,129651.27,dato revisado,Diego
+2026-05-30,Monte Verde,oriente,maiz,311.5,kilos,545653.39,baja produccion,Camila
+2026-05-31,Monte Verde,norte,yuca,130.89,kilos,201134.38,normal,Marta
+2026-06-01,La Pradera,oriente,huevos,179.99,unidades,359268.28,revision equipo,Luis
+2026-06-02,Monte Verde,norte,maiz,151.85,kilos,142053.18,normal,Camila
+2026-06-03,La Pradera,norte,huevos,129.55,unidades,84248.37,alta demanda,Diego
+2026-06-04,Santa Clara,occidente,huevos,98.53,unidades,76448.63,normal,Jorge
+2026-06-05,Monte Verde,occidente,yuca,128.89,kilos,180646.58,alta demanda,Sofia
+2026-06-06,Santa Clara,oriente,maiz,303.23,kilos,211486.72,normal,Jorge
+2026-06-07,Santa Clara,norte,maiz,282.36,kilos,382831.81,lluvia,Diego
+2026-06-08,Monte Verde,oriente,maiz,188.79,kilos,169332.58,sin novedad,Diego
+2026-06-09,Santa Clara,occidente,huevos,99.62,unidades,103574.47,revision equipo,Jorge
+2026-06-10,La Pradera,norte,huevos,122.48,unidades,121625.52,normal,Jorge
+2026-06-11,La Pradera,sur,huevos,72.56,unidades,64894.2,sin novedad,Carlos
+2026-06-12,El Progreso,norte,maiz,115.03,kilos,251130.65,alta demanda,Carlos
+2026-06-13,El Progreso,occidente,maiz,111.0,kilos,273920.53,sin novedad,Ana
+2026-06-14,La Pradera,norte,yuca,193.3,kilos,392550.65,alta demanda,Camila
+2026-06-15,Santa Clara,oriente,maiz,115.5,kilos,217897.01,baja produccion,Luis
+2026-06-16,Monte Verde,occidente,maiz,298.86,kilos,577478.19,baja produccion,Marta
+2026-06-17,Monte Verde,norte,yuca,109.85,kilos,196180.97,ajuste manual,Jorge
+2026-06-18,El Progreso,sur,yuca,86.81,kilos,77355.03,lluvia,Sofia
+2026-06-19,La Pradera,norte,huevos,127.89,unidades,297867.34,lluvia,Sofia
+2026-06-20,La Pradera,oriente,huevos,146.43,unidades,138178.76,normal,Diego
+2026-06-21,Los Arrayanes,norte,yuca,194.95,kilos,159443.45,normal,Ana
+2026-06-22,Monte Verde,sur,maiz,198.81,kilos,140414.99,ajuste manual,Diego
+2026-06-23,El Progreso,oriente,huevos,172.45,unidades,374507.83,normal,Ana
+2026-06-24,La Pradera,occidente,yuca,180.23,kilos,433805.47,sin novedad,Sofia
+2026-06-25,Monte Verde,oriente,maiz,165.31,kilos,353637.05,normal,Carlos
+2026-05-01,El Progreso,occidente,huevos,75.82,unidades,141900.08,lluvia,Carlos
+2026-05-02,Monte Verde,sur,huevos,34.13,unidades,70802.05,normal,Carlos
+2026-05-03,La Pradera,occidente,leche,46.57,litros,105598.83,sin novedad,Jorge
+2026-05-04,Los Arrayanes,sur,huevos,160.15,unidades,267065.12,dato revisado,Jorge
+2026-05-05,La Esperanza,norte,huevos,96.99,unidades,191846.7,alta demanda,Marta
+2026-05-06,La Esperanza,occidente,leche,52.42,litros,124564.11,revision equipo,Luis
+2026-05-07,Santa Clara,norte,leche,24.6,litros,26358.72,ajuste manual,Ana
+2026-05-08,Los Arrayanes,oriente,leche,25.23,litros,29683.12,dato revisado,Ana
+2026-05-09,Santa Clara,oriente,huevos,48.14,unidades,92168.63,normal,Camila
+2026-05-10,La Pradera,oriente,huevos,135.8,unidades,263923.2,revision equipo,Luis
+2026-05-11,El Progreso,oriente,leche,32.33,litros,48019.8,revision equipo,Sofia
+2026-05-12,La Pradera,sur,huevos,42.98,unidades,48463.78,baja produccion,Diego
+2026-05-13,La Pradera,occidente,maiz,192.2,kilos,272772.26,alta demanda,Jorge
+2026-05-14,Monte Verde,norte,yuca,79.23,kilos,178347.44,lluvia,Ana
+2026-05-15,La Pradera,norte,leche,43.62,litros,55609.74,baja produccion,Camila
+2026-05-16,La Pradera,oriente,maiz,193.52,kilos,215923.31,normal,Diego
+2026-05-17,Los Arrayanes,sur,leche,35.65,litros,46569.12,ajuste manual,Diego
+2026-05-18,La Pradera,oriente,maiz,315.75,kilos,487396.15,ajuste manual,Ana
+2026-05-19,La Esperanza,oriente,leche,77.53,litros,189742.86,revision equipo,Jorge
+2026-05-20,Santa Clara,oriente,leche,71.34,litros,75569.99,revision equipo,Camila
+2026-05-21,La Pradera,norte,maiz,269.89,kilos,334336.18,revision equipo,Marta
+2026-05-22,Santa Clara,sur,yuca,213.14,kilos,302348.13,baja produccion,Luis
+2026-05-23,Los Arrayanes,occidente,huevos,184.31,unidades,444675.49,normal,Diego
+2026-05-24,Monte Verde,occidente,yuca,180.21,kilos,157215.5,normal,Camila
+2026-05-25,La Esperanza,occidente,leche,34.53,litros,36916.89,alta demanda,Sofia
+2026-05-26,El Progreso,sur,leche,62.45,litros,95748.41,ajuste manual,Sofia
+2026-05-27,La Pradera,sur,yuca,215.56,kilos,147071.81,sin novedad,Diego
+2026-05-28,La Esperanza,sur,yuca,122.41,kilos,240420.9,lluvia,Camila
+2026-05-29,Monte Verde,occidente,maiz,214.43,kilos,482618.73,normal,Carlos
+2026-05-30,La Esperanza,norte,huevos,58.23,unidades,124095.02,ajuste manual,Carlos
+2026-05-31,Santa Clara,norte,maiz,0,kilos,0.0,normal,Marta
+2026-06-01,Santa Clara,sur,huevos,40.77,unidades,28603.12,alta demanda,Luis
+2026-06-02,Monte Verde,oriente,yuca,96.05,kilos,160760.15,dato revisado,Ana
+2026-06-03,Los Arrayanes,occidente,yuca,112.28,kilos,137512.66,normal,Marta
+2026-06-04,La Pradera,sur,yuca,0,kilos,0.0,sin novedad,Sofia
+2026-06-05,Santa Clara,oriente,maiz,232.53,kilos,464172.07,normal,Diego
+2026-06-06,La Esperanza,sur,huevos,39.76,unidades,43982.37,dato revisado,Sofia
+2026-06-07,El Progreso,sur,yuca,156.81,kilos,358249.92,alta demanda,Carlos
+2026-06-08,El Progreso,sur,maiz,251.93,kilos,618848.85,normal,Carlos
+2026-06-09,La Pradera,norte,maiz,132.96,kilos,108039.06,revision equipo,Ana
+2026-06-10,Monte Verde,oriente,yuca,113.34,kilos,149300.0,baja produccion,Camila
+2026-06-11,Los Arrayanes,oriente,leche,73.31,litros,117493.9,ajuste manual,Carlos
+2026-06-12,Monte Verde,oriente,huevos,130.06,unidades,279499.96,sin novedad,Diego
+2026-06-13,El Progreso,sur,huevos,143.86,unidades,130465.47,dato revisado,Marta
+2026-06-14,El Progreso,norte,yuca,81.46,kilos,183532.75,lluvia,Sofia
+2026-06-15,Santa Clara,oriente,maiz,301.77,kilos,555477.38,alta demanda,Jorge
+2026-06-16,El Progreso,sur,yuca,246.29,kilos,239284.88,alta demanda,Camila
+2026-06-17,La Pradera,sur,huevos,172.1,unidades,416320.22,baja produccion,Jorge
+2026-06-18,Santa Clara,norte,maiz,275.61,kilos,671986.71,ajuste manual,Diego
+2026-06-19,El Progreso,sur,huevos,170.1,unidades,140370.26,sin novedad,Jorge
+2026-06-20,La Esperanza,oriente,maiz,94.15,kilos,205632.94,baja produccion,Diego
+2026-06-21,La Pradera,sur,huevos,83.84,unidades,84281.52,baja produccion,Jorge
+2026-06-22,Los Arrayanes,occidente,maiz,267.54,kilos,174265.1,sin novedad,Diego
+2026-06-23,Santa Clara,occidente,huevos,47.2,unidades,47501.52,baja produccion,Ana
+2026-06-24,La Esperanza,norte,huevos,58.35,unidades,104573.46,ajuste manual,Sofia
+2026-06-25,Monte Verde,sur,maiz,242.85,kilos,534631.99,alta demanda,Sofia
+2026-05-01,Monte Verde,oriente,leche,56.56,litros,42039.52,baja produccion,Marta
+2026-05-02,El Progreso,oriente,maiz,211.62,kilos,419248.68,lluvia,Sofia
+2026-05-03,Santa Clara,sur,leche,55.49,litros,38395.58,revision equipo,Diego
+2026-05-04,La Esperanza,occidente,maiz,267.07,kilos,261341.73,normal,Ana
+2026-05-05,La Esperanza,oriente,yuca,211.7,kilos,288595.28,ajuste manual,Camila
+2026-05-06,Los Arrayanes,oriente,huevos,188.11,unidades,190602.5,ajuste manual,Camila
+2026-05-07,La Esperanza,occidente,huevos,170.42,unidades,321223.14,ajuste manual,Sofia
+2026-05-08,La Esperanza,norte,leche,56.77,litros,140840.46,revision equipo,Marta
+2026-05-09,La Esperanza,norte,maiz,306.97,kilos,320160.83,lluvia,Luis
+2026-05-10,Santa Clara,sur,huevos,48.05,unidades,92118.98,normal,Camila
+2026-05-11,El Progreso,norte,yuca,227.2,kilos,230050.83,ajuste manual,Diego
+2026-05-12,La Pradera,sur,maiz,154.3,kilos,194619.21,revision equipo,Ana
+2026-05-13,El Progreso,occidente,yuca,103.71,kilos,223713.54,revision equipo,Sofia
+2026-05-14,La Pradera,oriente,leche,29.94,litros,50271.62,dato revisado,Camila
+2026-05-15,Monte Verde,occidente,leche,78.87,litros,135244.01,revision equipo,Ana
+2026-05-16,La Pradera,occidente,leche,37.9,litros,55671.76,lluvia,Marta
+2026-05-17,El Progreso,oriente,maiz,82.1,kilos,125516.99,normal,Marta
+2026-05-18,Monte Verde,norte,maiz,290.21,kilos,304490.59,revision equipo,Sofia
+2026-05-19,La Esperanza,norte,yuca,86.23,kilos,163580.84,alta demanda,Ana
+2026-05-20,La Pradera,oriente,huevos,130.92,unidades,276322.09,alta demanda,Ana
+2026-05-21,Monte Verde,norte,leche,33.18,litros,24356.93,normal,Marta
+2026-05-22,Santa Clara,occidente,maiz,115.75,kilos,154151.58,normal,Marta
+2026-05-23,Monte Verde,oriente,leche,55.95,litros,85890.91,lluvia,Camila
+2026-05-24,Santa Clara,norte,maiz,197.76,kilos,190092.39,normal,Luis
+2026-05-25,Los Arrayanes,oriente,maiz,188.28,kilos,339493.62,normal,Sofia
+2026-05-26,El Progreso,norte,maiz,138.22,kilos,208669.1,baja produccion,Marta
+2026-05-27,Los Arrayanes,norte,yuca,145.58,kilos,236661.52,dato revisado,Jorge
+2026-05-28,Monte Verde,norte,huevos,107.54,unidades,186818.87,lluvia,Marta
+2026-05-29,Monte Verde,oriente,yuca,228.2,kilos,525368.25,revision equipo,Camila
+2026-05-30,Monte Verde,norte,yuca,233.79,kilos,424069.93,alta demanda,Ana
+2026-05-31,La Pradera,occidente,maiz,285.0,kilos,551670.48,lluvia,Marta
+2026-06-01,La Esperanza,oriente,huevos,134.8,unidades,202416.35,dato revisado,Diego
+2026-06-02,Santa Clara,sur,leche,54.42,litros,66166.83,dato revisado,Marta
+2026-06-03,La Pradera,sur,leche,70.73,litros,115942.91,dato revisado,Jorge
+2026-06-04,Los Arrayanes,norte,yuca,186.83,kilos,310663.45,revision equipo,Camila
+2026-06-05,El Progreso,sur,leche,33.36,litros,75794.82,revision equipo,Camila
+2026-06-06,El Progreso,oriente,huevos,98.03,unidades,187838.63,normal,Camila
+2026-06-07,Los Arrayanes,sur,huevos,42.85,unidades,91950.89,lluvia,Carlos
+2026-06-08,La Pradera,norte,leche,34.16,litros,30784.04,baja produccion,Diego
+2026-06-09,El Progreso,norte,huevos,83.17,unidades,177836.56,dato revisado,Marta
+2026-06-10,Monte Verde,norte,huevos,112.13,unidades,129864.59,lluvia,Camila
+2026-06-11,Los Arrayanes,oriente,huevos,0,unidades,0.0,lluvia,Camila
+2026-06-12,La Esperanza,sur,leche,29.31,litros,52158.85,lluvia,Jorge
+2026-06-13,Los Arrayanes,occidente,yuca,205.45,kilos,319639.28,dato revisado,Camila
+2026-06-14,El Progreso,norte,yuca,207.96,kilos,318418.63,baja produccion,Diego
+2026-06-15,Monte Verde,norte,maiz,97.4,kilos,155815.75,revision equipo,Camila
+2026-06-16,Los Arrayanes,oriente,yuca,190.5,kilos,229260.56,baja produccion,Diego
+2026-06-17,La Pradera,norte,leche,50.95,litros,47678.94,sin novedad,Sofia
+2026-06-18,La Pradera,oriente,leche,81.65,litros,88124.53,alta demanda,Camila
+2026-06-19,Monte Verde,norte,leche,39.69,litros,93867.11,dato revisado,Camila
+2026-06-20,Los Arrayanes,norte,maiz,95.67,kilos,181398.29,revision equipo,Diego
+2026-06-21,La Esperanza,sur,maiz,84.6,kilos,61389.71,normal,Jorge
+2026-06-22,El Progreso,oriente,huevos,135.19,unidades,90647.25,alta demanda,Carlos
+2026-06-23,La Esperanza,oriente,leche,35.22,litros,25871.26,revision equipo,Sofia
+2026-06-24,El Progreso,sur,leche,52.43,litros,53996.07,baja produccion,Ana
+2026-06-25,Monte Verde,norte,yuca,55.07,kilos,60936.86,baja produccion,Carlos
+2026-05-01,Los Arrayanes,occidente,huevos,120.72,unidades,207525.83,sin novedad,Camila
+2026-05-02,Santa Clara,occidente,yuca,63.6,kilos,44709.14,revision equipo,Marta
+2026-05-03,La Esperanza,oriente,leche,70.6,litros,148272.55,sin novedad,Luis
+2026-05-04,Santa Clara,occidente,leche,49.84,litros,74454.29,sin novedad,Carlos
+2026-05-05,El Progreso,oriente,leche,83.44,litros,66415.64,normal,Luis
+2026-05-06,La Esperanza,occidente,leche,72.55,litros,64203.85,sin novedad,Sofia
+2026-05-07,Monte Verde,sur,maiz,288.82,kilos,206091.58,ajuste manual,Marta
+2026-05-08,La Esperanza,sur,maiz,324.05,kilos,638227.86,normal,Carlos
+2026-05-09,Los Arrayanes,norte,leche,72.72,litros,58683.95,normal,Marta
+2026-05-10,Monte Verde,norte,yuca,83.92,kilos,72126.71,alta demanda,Camila
+2026-05-11,Monte Verde,sur,yuca,94.57,kilos,201555.49,dato revisado,Carlos
+2026-05-12,El Progreso,oriente,leche,0,litros,0.0,normal,Luis
+2026-05-13,Santa Clara,sur,yuca,234.81,kilos,356794.53,sin novedad,Camila
+2026-05-14,El Progreso,oriente,leche,41.16,litros,101501.54,baja produccion,Luis
+2026-05-15,Los Arrayanes,oriente,huevos,152.51,unidades,319685.8,lluvia,Luis
+2026-05-16,La Pradera,norte,huevos,60.95,unidades,144893.08,normal,Sofia
+2026-05-17,Santa Clara,sur,yuca,205.9,kilos,250098.36,dato revisado,Jorge
+2026-05-18,Monte Verde,oriente,yuca,165.56,kilos,375986.76,dato revisado,Jorge
+2026-05-19,La Esperanza,norte,leche,22.84,litros,30872.05,dato revisado,Diego
+2026-05-20,Los Arrayanes,sur,yuca,232.73,kilos,479217.7,baja produccion,Jorge
+2026-05-21,El Progreso,norte,maiz,91.88,kilos,151792.05,normal,Luis
+2026-05-22,La Esperanza,sur,maiz,313.5,kilos,297279.98,lluvia,Marta
+2026-05-23,Los Arrayanes,sur,yuca,102.54,kilos,244148.65,dato revisado,Camila
+2026-05-24,La Esperanza,occidente,yuca,50.08,kilos,113481.24,dato revisado,Jorge
+2026-05-25,Monte Verde,occidente,maiz,105.71,kilos,238315.38,sin novedad,Luis
+2026-05-26,Los Arrayanes,sur,huevos,104.59,unidades,145288.57,baja produccion,Camila
+2026-05-27,Monte Verde,sur,leche,52.04,litros,61042.79,revision equipo,Marta
+2026-05-28,Monte Verde,sur,huevos,84.77,unidades,62080.8,alta demanda,Carlos
+2026-05-29,La Pradera,oriente,huevos,128.14,unidades,121381.87,baja produccion,Marta
+2026-05-30,El Progreso,sur,leche,42.93,litros,48598.79,normal,Camila
+2026-05-31,El Progreso,occidente,maiz,93.73,kilos,133718.58,normal,Luis
+2026-06-01,La Esperanza,oriente,maiz,305.19,kilos,238125.12,alta demanda,Jorge
+2026-06-02,Los Arrayanes,norte,yuca,202.08,kilos,492056.38,dato revisado,Sofia
+2026-06-03,Los Arrayanes,sur,huevos,185.78,unidades,429319.71,lluvia,Camila
+2026-06-04,La Pradera,sur,maiz,136.19,kilos,107235.61,ajuste manual,Luis
+2026-06-05,Santa Clara,norte,huevos,168.92,unidades,370096.25,normal,Diego
+2026-06-06,El Progreso,occidente,maiz,268.16,kilos,255121.33,lluvia,Sofia
+2026-06-07,El Progreso,oriente,leche,44.72,litros,32757.44,lluvia,Sofia
+2026-06-08,La Pradera,norte,leche,59.77,litros,107744.34,alta demanda,Camila
+2026-06-09,Los Arrayanes,occidente,maiz,244.21,kilos,609578.44,sin novedad,Sofia
+2026-06-10,El Progreso,occidente,huevos,145.44,unidades,172219.91,dato revisado,Ana
+2026-06-11,Los Arrayanes,norte,yuca,85.39,kilos,60607.82,lluvia,Sofia
+2026-06-12,Monte Verde,norte,yuca,89.18,kilos,118194.71,normal,Ana
+2026-06-13,Monte Verde,occidente,yuca,246.09,kilos,225986.06,normal,Diego
+2026-06-14,La Pradera,oriente,yuca,253.42,kilos,165891.94,sin novedad,Diego
+2026-06-15,La Esperanza,sur,leche,73.65,litros,145471.43,baja produccion,Carlos
+2026-06-16,Monte Verde,occidente,leche,84.43,litros,204502.33,alta demanda,Luis
+2026-06-17,Monte Verde,oriente,huevos,75.69,unidades,132607.1,revision equipo,Carlos
+2026-06-18,La Pradera,norte,maiz,164.29,kilos,151529.53,revision equipo,Carlos
+2026-06-19,El Progreso,norte,leche,0,litros,0.0,dato revisado,Camila
+2026-06-20,Los Arrayanes,oriente,huevos,56.92,unidades,85988.96,lluvia,Marta
+2026-06-21,Los Arrayanes,sur,leche,68.69,litros,146959.69,alta demanda,Carlos
+2026-06-22,Los Arrayanes,occidente,leche,79.13,litros,77399.06,sin novedad,Diego
+2026-06-23,Monte Verde,sur,yuca,91.9,kilos,148772.22,alta demanda,Carlos
+2026-06-24,Monte Verde,norte,huevos,100.84,unidades,133378.8,lluvia,Ana
+2026-06-25,Monte Verde,occidente,huevos,81.49,unidades,54201.75,lluvia,Luis
+2026-05-01,Monte Verde,oriente,maiz,174.39,kilos,370935.4,dato revisado,Sofia
+2026-05-02,El Progreso,norte,leche,0,litros,0.0,baja produccion,Ana
+2026-05-03,Santa Clara,norte,huevos,30.38,unidades,46163.28,ajuste manual,Marta
+2026-05-04,El Progreso,sur,maiz,108.77,kilos,82114.66,baja produccion,Jorge
+2026-05-05,Santa Clara,oriente,yuca,60.01,kilos,124267.02,dato revisado,Jorge
+2026-05-06,La Esperanza,oriente,maiz,323.02,kilos,501502.13,dato revisado,Sofia
+2026-05-07,El Progreso,occidente,leche,49.28,litros,85825.27,normal,Diego
+2026-05-08,La Pradera,sur,huevos,41.5,unidades,61436.24,ajuste manual,Sofia
+2026-05-09,Los Arrayanes,oriente,leche,51.53,litros,94523.76,lluvia,Camila
+2026-05-10,Santa Clara,sur,leche,65.96,litros,140919.97,sin novedad,Sofia
+2026-05-11,El Progreso,oriente,yuca,165.09,kilos,220563.42,dato revisado,Diego
+2026-05-12,La Esperanza,oriente,leche,59.48,litros,106355.38,revision equipo,Carlos
+2026-05-13,Monte Verde,oriente,leche,72.52,litros,178370.36,alta demanda,Diego
+2026-05-14,La Esperanza,sur,maiz,240.97,kilos,470166.19,lluvia,Luis
+2026-05-15,Los Arrayanes,oriente,leche,62.7,litros,109603.45,normal,Diego
+2026-05-16,La Pradera,norte,huevos,88.56,unidades,57923.69,revision equipo,Camila
+2026-05-17,Los Arrayanes,oriente,yuca,258.85,kilos,624865.57,dato revisado,Luis
+2026-05-18,Monte Verde,sur,huevos,86.98,unidades,76321.96,revision equipo,Camila
+2026-05-19,Monte Verde,oriente,maiz,101.44,kilos,105430.77,alta demanda,Camila
+2026-05-20,Monte Verde,sur,maiz,206.37,kilos,137940.89,ajuste manual,Carlos
+2026-05-21,La Esperanza,oriente,yuca,122.07,kilos,239158.31,ajuste manual,Diego
+2026-05-22,El Progreso,oriente,maiz,140.72,kilos,329332.21,revision equipo,Luis
+2026-05-23,La Pradera,sur,yuca,136.96,kilos,100935.17,sin novedad,Carlos
+2026-05-24,La Esperanza,sur,yuca,91.27,kilos,117814.51,normal,Ana
+2026-05-25,El Progreso,norte,huevos,76.36,unidades,91905.86,normal,Camila
+2026-05-26,Santa Clara,sur,leche,81.53,litros,151721.66,revision equipo,Diego
+2026-05-27,Monte Verde,norte,maiz,294.87,kilos,485683.52,revision equipo,Marta
+2026-05-28,Los Arrayanes,oriente,leche,74.65,litros,175712.99,alta demanda,Ana
+2026-05-29,Los Arrayanes,occidente,huevos,128.13,unidades,214039.31,baja produccion,Marta
+2026-05-30,La Esperanza,oriente,leche,57.99,litros,74084.79,lluvia,Sofia
+2026-05-31,La Pradera,occidente,yuca,110.05,kilos,75913.07,baja produccion,Diego
+2026-06-01,Los Arrayanes,occidente,maiz,91.01,kilos,80343.17,revision equipo,Marta
+2026-06-02,Los Arrayanes,norte,huevos,173.37,unidades,306395.51,sin novedad,Sofia
+2026-06-03,Santa Clara,norte,yuca,249.32,kilos,391920.99,normal,Jorge
+2026-06-04,La Esperanza,oriente,huevos,174.74,unidades,314958.36,dato revisado,Ana
+2026-06-05,Monte Verde,occidente,yuca,241.73,kilos,261559.23,normal,Carlos
+2026-06-06,La Pradera,occidente,huevos,80.85,unidades,178459.86,normal,Camila
+2026-06-07,Monte Verde,norte,yuca,194.3,kilos,343005.91,baja produccion,Camila
+2026-06-08,La Esperanza,oriente,yuca,259.02,kilos,548902.27,sin novedad,Luis
+2026-06-09,El Progreso,oriente,yuca,85.83,kilos,62829.11,ajuste manual,Luis
+2026-06-10,Santa Clara,norte,yuca,71.91,kilos,143412.22,revision equipo,Jorge
+2026-06-11,La Pradera,oriente,huevos,0,unidades,0.0,alta demanda,Diego
+2026-06-12,El Progreso,oriente,maiz,311.45,kilos,619573.37,normal,Diego
+2026-06-13,El Progreso,oriente,maiz,257.05,kilos,236135.79,dato revisado,Sofia
+2026-06-14,Los Arrayanes,oriente,huevos,49.78,unidades,45480.48,revision equipo,Sofia
+2026-06-15,Monte Verde,sur,huevos,189.58,unidades,212399.62,alta demanda,Jorge
+2026-06-16,La Pradera,occidente,leche,39.42,litros,85323.22,baja produccion,Diego
+2026-06-17,La Esperanza,norte,huevos,126.79,unidades,232476.73,revision equipo,Ana
+2026-06-18,La Esperanza,oriente,maiz,275.52,kilos,558007.63,baja produccion,Sofia
+2026-06-19,Monte Verde,norte,leche,75.39,litros,70708.62,dato revisado,Jorge
+2026-06-20,Santa Clara,oriente,huevos,165.62,unidades,230607.42,revision equipo,Diego
+2026-06-21,La Esperanza,norte,yuca,138.61,kilos,239694.31,sin novedad,Sofia
+2026-06-22,El Progreso,sur,huevos,45.91,unidades,73067.5,baja produccion,Jorge
+2026-06-23,La Esperanza,occidente,maiz,196.6,kilos,329275.07,dato revisado,Luis
+2026-06-24,La Esperanza,occidente,leche,51.15,litros,60627.98,baja produccion,Jorge
+2026-06-25,El Progreso,norte,huevos,0,unidades,0.0,ajuste manual,Diego
+2026-05-01,La Esperanza,norte,maiz,206.39,kilos,346802.61,revision equipo,Carlos
+2026-05-02,El Progreso,occidente,maiz,131.53,kilos,225510.17,ajuste manual,Jorge
+2026-05-03,La Pradera,sur,leche,49.19,litros,99935.52,ajuste manual,Marta
+2026-05-04,Monte Verde,oriente,huevos,140.56,unidades,274044.94,normal,Carlos
+2026-05-05,El Progreso,norte,maiz,163.17,kilos,401121.75,dato revisado,Camila
+2026-05-06,Santa Clara,occidente,leche,53.96,litros,49950.98,normal,Marta
+2026-05-07,Santa Clara,oriente,maiz,241.62,kilos,569217.03,sin novedad,Jorge
+2026-05-08,Monte Verde,oriente,maiz,269.0,kilos,347786.95,normal,Luis
+2026-05-09,La Esperanza,norte,leche,68.34,litros,133305.19,sin novedad,Diego
+2026-05-10,La Esperanza,occidente,huevos,62.44,unidades,74029.07,alta demanda,Marta
+2026-05-11,Monte Verde,oriente,huevos,42.02,unidades,100249.8,lluvia,Carlos
+2026-05-12,El Progreso,oriente,huevos,122.91,unidades,302678.96,ajuste manual,Sofia
+2026-05-13,Monte Verde,norte,yuca,221.51,kilos,496165.32,sin novedad,Sofia
+2026-05-14,La Esperanza,oriente,huevos,49.79,unidades,76904.18,normal,Diego
+2026-05-15,Monte Verde,norte,leche,78.05,litros,144646.92,dato revisado,Ana
+2026-05-16,Los Arrayanes,sur,leche,26.17,litros,48012.33,sin novedad,Carlos
+2026-05-17,Santa Clara,occidente,yuca,256.8,kilos,181758.09,ajuste manual,Sofia
+2026-05-18,Monte Verde,oriente,maiz,140.53,kilos,260494.51,baja produccion,Jorge
+2026-05-19,Monte Verde,oriente,huevos,123.02,unidades,173454.77,baja produccion,Ana
+2026-05-20,Monte Verde,oriente,yuca,98.6,kilos,116249.87,lluvia,Jorge
+2026-05-21,Santa Clara,norte,leche,47.55,litros,43244.24,ajuste manual,Carlos
+2026-05-22,La Pradera,oriente,huevos,143.6,unidades,308147.34,lluvia,Carlos
+2026-05-23,La Pradera,oriente,maiz,209.45,kilos,191848.08,baja produccion,Sofia
+2026-05-24,Los Arrayanes,norte,yuca,55.71,kilos,68779.57,dato revisado,Camila
+2026-05-25,La Esperanza,norte,maiz,294.59,kilos,578321.07,dato revisado,Carlos
+2026-05-26,Los Arrayanes,sur,leche,45.77,litros,95357.12,sin novedad,Carlos
+2026-05-27,Monte Verde,norte,yuca,186.0,kilos,231685.93,lluvia,Camila
+2026-05-28,Monte Verde,oriente,huevos,173.91,unidades,335724.72,alta demanda,Camila
+2026-05-29,Los Arrayanes,occidente,maiz,196.76,kilos,474090.65,dato revisado,Luis
+2026-05-30,Santa Clara,occidente,huevos,34.3,unidades,32479.07,revision equipo,Jorge
+2026-05-31,Monte Verde,sur,maiz,307.97,kilos,554001.43,baja produccion,Diego
+2026-06-01,Santa Clara,oriente,leche,66.67,litros,54437.54,sin novedad,Camila
+2026-06-02,El Progreso,occidente,leche,52.77,litros,82019.17,revision equipo,Camila
+2026-06-03,Monte Verde,occidente,leche,41.48,litros,40903.54,ajuste manual,Luis
+2026-06-04,Monte Verde,oriente,leche,22.08,litros,54657.4,sin novedad,Sofia
+2026-06-05,La Pradera,sur,maiz,87.46,kilos,89024.63,lluvia,Diego
+2026-06-06,Santa Clara,sur,leche,25.95,litros,58150.44,baja produccion,Ana
+2026-06-07,La Esperanza,occidente,maiz,147.72,kilos,102502.06,normal,Marta
+2026-06-08,El Progreso,occidente,leche,69.5,litros,139269.16,ajuste manual,Marta
+2026-06-09,Los Arrayanes,occidente,yuca,234.89,kilos,468020.22,baja produccion,Carlos
+2026-06-10,El Progreso,occidente,huevos,116.12,unidades,248145.94,alta demanda,Ana
+2026-06-11,Los Arrayanes,sur,huevos,35.59,unidades,65968.72,ajuste manual,Sofia
+2026-06-12,Los Arrayanes,norte,huevos,122.14,unidades,110051.82,normal,Camila
+2026-06-13,La Esperanza,sur,leche,69.02,litros,155846.96,revision equipo,Marta
+2026-06-14,Monte Verde,sur,leche,74.44,litros,138219.26,sin novedad,Sofia
+2026-06-15,Monte Verde,norte,yuca,135.1,kilos,157009.55,ajuste manual,Luis
+2026-06-16,Monte Verde,norte,leche,67.47,litros,45610.8,normal,Marta
+2026-06-17,Monte Verde,occidente,huevos,39.56,unidades,94820.1,revision equipo,Sofia
+2026-06-18,Monte Verde,oriente,leche,82.83,litros,113848.22,normal,Diego
+2026-06-19,Monte Verde,sur,maiz,213.11,kilos,251526.93,dato revisado,Camila
+2026-06-20,La Esperanza,sur,yuca,78.84,kilos,95882.96,sin novedad,Camila
+2026-06-21,El Progreso,sur,leche,23.63,litros,43089.7,dato revisado,Marta
+2026-06-22,La Pradera,norte,leche,79.55,litros,149444.32,normal,Jorge
+2026-06-23,Los Arrayanes,oriente,huevos,173.65,unidades,220176.32,alta demanda,Jorge
+2026-06-24,La Pradera,occidente,maiz,192.55,kilos,438635.56,dato revisado,Ana
+2026-06-25,El Progreso,sur,yuca,63.57,kilos,90461.27,normal,Luis
+2026-05-01,Santa Clara,occidente,maiz,304.03,kilos,518094.36,revision equipo,Jorge
+2026-05-02,La Pradera,oriente,huevos,160.72,unidades,240775.63,alta demanda,Diego
+2026-05-03,El Progreso,norte,yuca,130.95,kilos,313025.98,lluvia,Marta
+2026-05-04,Monte Verde,norte,leche,68.65,litros,86795.21,normal,Jorge
+2026-05-05,Los Arrayanes,norte,leche,33.34,litros,25553.43,lluvia,Diego
+2026-05-06,El Progreso,norte,yuca,175.4,kilos,116170.35,alta demanda,Luis
+2026-05-07,Santa Clara,oriente,maiz,263.11,kilos,481406.14,sin novedad,Diego
+2026-05-08,Monte Verde,oriente,huevos,130.15,unidades,324331.76,lluvia,Luis
+2026-05-09,Los Arrayanes,norte,huevos,50.18,unidades,96675.24,normal,Luis
+2026-05-10,Santa Clara,oriente,huevos,166.25,unidades,315608.13,lluvia,Camila
+2026-05-11,Los Arrayanes,occidente,huevos,66.3,unidades,160122.07,sin novedad,Ana
+2026-05-12,La Esperanza,occidente,yuca,85.07,kilos,180698.38,lluvia,Carlos
+2026-05-13,Los Arrayanes,occidente,huevos,160.18,unidades,168080.88,normal,Ana
+2026-05-14,Monte Verde,oriente,maiz,317.14,kilos,781056.23,normal,Camila
+2026-05-15,La Esperanza,norte,leche,29.19,litros,39979.39,ajuste manual,Ana
+2026-05-16,La Pradera,oriente,maiz,80.92,kilos,82751.48,normal,Luis
+2026-05-17,Santa Clara,norte,maiz,250.77,kilos,248291.44,alta demanda,Marta
+2026-05-18,La Pradera,sur,yuca,65.99,kilos,111068.36,sin novedad,Sofia
+2026-05-19,La Pradera,sur,leche,30.15,litros,57358.48,sin novedad,Diego
+2026-05-20,El Progreso,norte,maiz,91.88,kilos,138169.77,revision equipo,Marta
+2026-05-21,El Progreso,sur,yuca,189.05,kilos,384944.35,normal,Luis
+2026-05-22,La Esperanza,norte,yuca,220.29,kilos,493527.1,alta demanda,Marta
+2026-05-23,Santa Clara,oriente,huevos,169.51,unidades,274444.83,revision equipo,Camila
+2026-05-24,El Progreso,occidente,yuca,121.73,kilos,140217.32,baja produccion,Camila
+2026-05-25,Los Arrayanes,oriente,maiz,206.18,kilos,157208.24,revision equipo,Ana
+2026-05-26,La Esperanza,norte,huevos,180.72,unidades,201955.68,sin novedad,Ana
+2026-05-27,Monte Verde,norte,huevos,176.14,unidades,372246.99,sin novedad,Sofia
+2026-05-28,El Progreso,oriente,yuca,227.58,kilos,494131.88,ajuste manual,Marta
+2026-05-29,El Progreso,sur,maiz,212.64,kilos,503967.86,ajuste manual,Ana
+2026-05-30,Santa Clara,sur,maiz,223.97,kilos,279372.17,baja produccion,Sofia
+2026-05-31,La Pradera,occidente,leche,48.64,litros,38790.57,dato revisado,Carlos
+2026-06-01,La Esperanza,oriente,yuca,79.44,kilos,56494.72,alta demanda,Camila
+2026-06-02,El Progreso,norte,yuca,235.28,kilos,547874.45,alta demanda,Ana
+2026-06-03,Los Arrayanes,norte,yuca,162.15,kilos,325364.15,revision equipo,Marta
+2026-06-04,La Esperanza,oriente,maiz,219.98,kilos,344233.01,sin novedad,Luis
+2026-06-05,La Pradera,sur,yuca,112.26,kilos,257274.78,lluvia,Marta
+2026-06-06,La Pradera,occidente,yuca,120.27,kilos,153704.24,lluvia,Sofia
+2026-06-07,Monte Verde,sur,yuca,80.6,kilos,119357.8,sin novedad,Camila
+2026-06-08,La Esperanza,oriente,huevos,104.73,unidades,181872.95,sin novedad,Camila
+2026-06-09,La Esperanza,occidente,maiz,156.83,kilos,297442.92,alta demanda,Camila
+2026-06-10,Santa Clara,occidente,leche,39.0,litros,87452.11,dato revisado,Ana
+2026-06-11,La Esperanza,sur,leche,69.38,litros,163386.51,normal,Luis
+2026-06-12,Santa Clara,occidente,leche,77.75,litros,193419.63,alta demanda,Luis
+2026-06-13,Los Arrayanes,norte,leche,76.6,litros,167589.94,ajuste manual,Carlos
+2026-06-14,La Pradera,norte,huevos,69.76,unidades,114537.47,revision equipo,Ana
+2026-06-15,La Pradera,oriente,yuca,102.47,kilos,107214.44,sin novedad,Sofia
+2026-06-16,Los Arrayanes,norte,yuca,65.62,kilos,102474.52,alta demanda,Diego
+2026-06-17,Santa Clara,norte,maiz,188.44,kilos,437467.35,dato revisado,Carlos
+2026-06-18,Santa Clara,oriente,leche,77.25,litros,168205.45,sin novedad,Sofia
+2026-06-19,Santa Clara,norte,yuca,139.94,kilos,137406.36,alta demanda,Ana
+2026-06-20,Santa Clara,occidente,yuca,218.88,kilos,276785.9,ajuste manual,Carlos
+2026-06-21,La Pradera,sur,maiz,85.31,kilos,66684.66,lluvia,Carlos
+2026-06-22,Monte Verde,sur,yuca,126.96,kilos,113671.97,alta demanda,Sofia
+2026-06-23,El Progreso,occidente,yuca,205.51,kilos,145222.71,ajuste manual,Luis
+2026-06-24,La Pradera,oriente,yuca,246.19,kilos,534987.07,ajuste manual,Carlos
+2026-06-25,Los Arrayanes,oriente,huevos,90.37,unidades,201895.92,normal,Camila
+2026-05-01,Santa Clara,occidente,leche,0,litros,0.0,lluvia,Luis
+2026-05-02,El Progreso,sur,yuca,251.23,kilos,359651.54,dato revisado,Diego
+2026-05-03,Monte Verde,oriente,maiz,178.23,kilos,252194.96,baja produccion,Diego
+2026-05-04,El Progreso,occidente,maiz,249.98,kilos,377636.26,baja produccion,Ana
+2026-05-05,La Pradera,oriente,yuca,59.49,kilos,40439.42,dato revisado,Camila
+2026-05-06,Monte Verde,oriente,leche,62.66,litros,114657.02,baja produccion,Jorge
+2026-05-07,El Progreso,norte,maiz,184.27,kilos,155893.81,normal,Carlos
+2026-05-08,La Esperanza,oriente,yuca,98.27,kilos,215787.01,revision equipo,Camila
+2026-05-09,La Pradera,oriente,huevos,147.43,unidades,255834.48,alta demanda,Camila
+2026-05-10,La Pradera,oriente,yuca,249.19,kilos,342576.75,dato revisado,Sofia
+2026-05-11,Monte Verde,occidente,maiz,164.29,kilos,291950.15,sin novedad,Carlos
+2026-05-12,La Esperanza,norte,yuca,218.72,kilos,526140.27,ajuste manual,Jorge
+2026-05-13,Los Arrayanes,oriente,yuca,178.6,kilos,332681.83,normal,Marta
+2026-05-14,Santa Clara,oriente,leche,50.51,litros,103452.31,baja produccion,Diego
+2026-05-15,Monte Verde,norte,yuca,176.79,kilos,216881.97,baja produccion,Carlos
+2026-05-16,La Pradera,sur,leche,47.14,litros,43982.75,dato revisado,Ana
+2026-05-17,El Progreso,norte,maiz,229.46,kilos,205790.22,revision equipo,Marta
+2026-05-18,Monte Verde,norte,maiz,222.42,kilos,458166.42,baja produccion,Luis
+2026-05-19,La Esperanza,norte,huevos,153.26,unidades,252338.09,alta demanda,Jorge
+2026-05-20,Monte Verde,occidente,yuca,52.52,kilos,41606.82,ajuste manual,Ana
+2026-05-21,La Pradera,norte,maiz,82.97,kilos,147222.02,ajuste manual,Diego
+2026-05-22,Monte Verde,occidente,maiz,84.49,kilos,134898.57,lluvia,Diego
+2026-05-23,El Progreso,oriente,huevos,32.7,unidades,43291.77,sin novedad,Marta
+2026-05-24,La Esperanza,norte,leche,59.16,litros,111419.25,baja produccion,Jorge
+2026-05-25,Monte Verde,oriente,huevos,89.83,unidades,174012.02,sin novedad,Carlos
+2026-05-26,Monte Verde,sur,huevos,121.22,unidades,125259.76,alta demanda,Carlos
+2026-05-27,La Pradera,occidente,yuca,118.81,kilos,88687.06,lluvia,Diego
+2026-05-28,La Esperanza,norte,huevos,47.7,unidades,83303.05,sin novedad,Carlos
+2026-05-29,Santa Clara,sur,yuca,65.84,kilos,90580.33,revision equipo,Camila
+2026-05-30,El Progreso,occidente,yuca,189.8,kilos,174504.99,normal,Luis
+2026-05-31,Los Arrayanes,oriente,huevos,42.88,unidades,100014.3,lluvia,Diego
+2026-06-01,Los Arrayanes,sur,maiz,149.26,kilos,335949.16,lluvia,Camila
+2026-06-02,Monte Verde,occidente,leche,55.61,litros,39130.81,normal,Carlos
+2026-06-03,La Esperanza,sur,yuca,103.21,kilos,240994.22,dato revisado,Luis
+2026-06-04,Santa Clara,sur,huevos,156.63,unidades,161273.53,dato revisado,Diego
+2026-06-05,El Progreso,norte,leche,61.95,litros,58479.63,baja produccion,Carlos
+2026-06-06,El Progreso,sur,yuca,188.94,kilos,189248.41,revision equipo,Jorge
+2026-06-07,Los Arrayanes,sur,leche,47.93,litros,33483.72,ajuste manual,Camila
+2026-06-08,Santa Clara,occidente,yuca,239.9,kilos,332597.74,ajuste manual,Jorge
+2026-06-09,Los Arrayanes,norte,huevos,104.85,unidades,138545.64,ajuste manual,Diego
+2026-06-10,Los Arrayanes,norte,leche,23.58,litros,56051.65,dato revisado,Camila
+2026-06-11,La Pradera,sur,yuca,198.98,kilos,209928.29,ajuste manual,Carlos
+2026-06-12,Los Arrayanes,occidente,huevos,107.63,unidades,190040.52,ajuste manual,Jorge
+2026-06-13,La Esperanza,occidente,leche,62.15,litros,86105.07,ajuste manual,Luis
+2026-06-14,La Esperanza,oriente,maiz,205.91,kilos,470908.0,ajuste manual,Luis
+2026-06-15,Monte Verde,oriente,leche,55.54,litros,112098.56,dato revisado,Diego
+2026-06-16,Santa Clara,occidente,maiz,169.77,kilos,324773.58,baja produccion,Marta
+2026-06-17,Santa Clara,occidente,leche,64.09,litros,153288.21,dato revisado,Jorge
+2026-06-18,El Progreso,oriente,yuca,71.24,kilos,53763.88,ajuste manual,Ana
+2026-06-19,La Esperanza,oriente,yuca,121.42,kilos,119947.94,ajuste manual,Camila
+2026-06-20,Los Arrayanes,oriente,leche,84.16,litros,110476.07,ajuste manual,Camila
+2026-06-21,La Pradera,oriente,huevos,107.62,unidades,193388.94,dato revisado,Luis
+2026-06-22,La Esperanza,oriente,huevos,123.03,unidades,194479.14,ajuste manual,Camila
+2026-06-23,Los Arrayanes,oriente,yuca,123.97,kilos,273199.23,baja produccion,Sofia
+2026-06-24,La Pradera,occidente,huevos,61.34,unidades,107711.75,lluvia,Diego
+2026-06-25,La Esperanza,sur,yuca,74.86,kilos,168880.89,revision equipo,Carlos
+2026-05-01,El Progreso,norte,maiz,96.38,kilos,129276.03,sin novedad,Carlos
+2026-05-02,La Esperanza,norte,maiz,0,kilos,0.0,baja produccion,Luis
+2026-05-03,Santa Clara,sur,huevos,81.8,unidades,142278.98,sin novedad,Sofia
+2026-05-04,Santa Clara,occidente,leche,46.77,litros,115344.73,alta demanda,Ana
+2026-05-05,Santa Clara,oriente,leche,77.45,litros,100196.91,alta demanda,Marta
+2026-05-06,Santa Clara,occidente,leche,25.58,litros,48376.44,baja produccion,Camila
+2026-05-07,Santa Clara,oriente,huevos,166.2,unidades,295764.83,baja produccion,Jorge
+2026-05-08,Santa Clara,oriente,leche,0,litros,0.0,alta demanda,Jorge
+2026-05-09,El Progreso,occidente,yuca,228.87,kilos,355156.77,lluvia,Carlos
+2026-05-10,Los Arrayanes,norte,maiz,139.43,kilos,144835.92,baja produccion,Ana
+2026-05-11,La Pradera,occidente,yuca,73.41,kilos,82916.18,alta demanda,Jorge
+2026-05-12,Santa Clara,oriente,huevos,180.6,unidades,160651.27,ajuste manual,Camila
+2026-05-13,Los Arrayanes,occidente,yuca,126.32,kilos,260899.27,alta demanda,Marta
+2026-05-14,La Esperanza,sur,maiz,154.31,kilos,297438.43,alta demanda,Luis
+2026-05-15,Monte Verde,oriente,huevos,54.26,unidades,76041.88,ajuste manual,Camila
+2026-05-16,La Pradera,sur,leche,65.48,litros,48413.87,revision equipo,Diego
+2026-05-17,Santa Clara,occidente,huevos,71.05,unidades,100764.56,normal,Carlos
+2026-05-18,La Pradera,oriente,maiz,134.56,kilos,186935.2,alta demanda,Jorge
+2026-05-19,Monte Verde,oriente,leche,62.99,litros,139119.55,alta demanda,Camila
+2026-05-20,El Progreso,norte,yuca,187.15,kilos,150207.1,ajuste manual,Ana
+2026-05-21,Los Arrayanes,sur,yuca,176.76,kilos,219475.95,revision equipo,Ana
+2026-05-22,Los Arrayanes,oriente,yuca,102.79,kilos,113121.86,sin novedad,Diego
+2026-05-23,La Pradera,sur,maiz,99.74,kilos,110660.85,normal,Ana
+2026-05-24,Santa Clara,sur,huevos,121.6,unidades,142364.22,ajuste manual,Carlos
+2026-05-25,El Progreso,sur,huevos,97.7,unidades,223779.57,sin novedad,Camila
+2026-05-26,Santa Clara,norte,huevos,103.63,unidades,219899.65,ajuste manual,Luis
+2026-05-27,La Pradera,oriente,maiz,96.16,kilos,111991.7,normal,Jorge
+2026-05-28,La Pradera,oriente,leche,73.53,litros,88064.3,dato revisado,Jorge
+2026-05-29,Santa Clara,occidente,leche,36.11,litros,70792.3,revision equipo,Ana
+2026-05-30,La Esperanza,occidente,huevos,183.31,unidades,138023.63,lluvia,Camila
+2026-05-31,La Esperanza,sur,maiz,138.0,kilos,185060.08,lluvia,Diego
+2026-06-01,La Pradera,oriente,leche,41.7,litros,103005.01,lluvia,Camila
+2026-06-02,Santa Clara,norte,yuca,79.8,kilos,88076.52,lluvia,Camila
+2026-06-03,La Esperanza,sur,leche,62.28,litros,72660.71,revision equipo,Jorge
+2026-06-04,El Progreso,occidente,yuca,142.54,kilos,277338.63,baja produccion,Sofia
+2026-06-05,La Esperanza,sur,leche,38.18,litros,26873.06,baja produccion,Ana
+2026-06-06,El Progreso,norte,yuca,91.98,kilos,90884.36,sin novedad,Jorge
+2026-06-07,La Esperanza,occidente,leche,66.61,litros,147496.42,lluvia,Marta
+2026-06-08,La Esperanza,sur,leche,31.32,litros,55308.5,sin novedad,Luis
+2026-06-09,La Esperanza,sur,maiz,262.02,kilos,642422.62,ajuste manual,Jorge
+2026-06-10,Monte Verde,sur,yuca,0,kilos,0.0,revision equipo,Jorge
+2026-06-11,Los Arrayanes,sur,maiz,187.73,kilos,366087.57,alta demanda,Ana
+2026-06-12,Santa Clara,norte,maiz,170.33,kilos,193330.32,ajuste manual,Carlos
+2026-06-13,La Esperanza,occidente,yuca,136.97,kilos,121753.17,dato revisado,Diego
+2026-06-14,La Esperanza,norte,leche,40.9,litros,32388.95,ajuste manual,Luis
+2026-06-15,Monte Verde,occidente,leche,84.54,litros,205537.45,sin novedad,Sofia
+2026-06-16,El Progreso,oriente,leche,37.25,litros,35816.51,ajuste manual,Ana
+2026-06-17,El Progreso,sur,leche,62.92,litros,107256.0,dato revisado,Carlos
+2026-06-18,Los Arrayanes,oriente,yuca,149.15,kilos,174635.53,sin novedad,Luis
+2026-06-19,La Esperanza,sur,yuca,0,kilos,0.0,sin novedad,Marta
+2026-06-20,Monte Verde,sur,yuca,188.04,kilos,220144.73,alta demanda,Luis
+2026-06-21,Santa Clara,sur,leche,44.26,litros,95054.28,dato revisado,Camila
+2026-06-22,Monte Verde,norte,huevos,146.79,unidades,267389.92,baja produccion,Camila
+2026-06-23,La Pradera,occidente,huevos,61.65,unidades,142470.85,alta demanda,Jorge
+2026-06-24,La Pradera,sur,huevos,151.66,unidades,146931.26,revision equipo,Ana
+2026-06-25,El Progreso,occidente,yuca,168.41,kilos,393077.33,lluvia,Luis
+2026-05-01,Santa Clara,sur,maiz,139.46,kilos,133171.1,normal,Ana
+2026-05-02,Los Arrayanes,sur,maiz,141.24,kilos,249279.33,lluvia,Carlos
+2026-05-03,El Progreso,oriente,yuca,192.11,kilos,282862.94,normal,Carlos
+2026-05-04,Monte Verde,norte,huevos,121.12,unidades,103167.25,lluvia,Camila
+2026-05-05,Santa Clara,sur,yuca,76.03,kilos,160171.02,revision equipo,Jorge
+2026-05-06,Monte Verde,norte,leche,44.7,litros,71463.44,revision equipo,Diego
+2026-05-07,La Pradera,sur,leche,80.47,litros,63660.21,dato revisado,Luis
+2026-05-08,La Esperanza,oriente,huevos,119.17,unidades,177509.94,normal,Marta
+2026-05-09,Santa Clara,norte,yuca,196.0,kilos,420717.6,lluvia,Marta
+2026-05-10,La Pradera,sur,leche,27.69,litros,63859.55,sin novedad,Camila
+2026-05-11,Los Arrayanes,occidente,yuca,224.02,kilos,192309.39,lluvia,Carlos
+2026-05-12,El Progreso,occidente,leche,33.47,litros,66905.67,sin novedad,Jorge
+2026-05-13,El Progreso,sur,yuca,139.48,kilos,168752.1,revision equipo,Ana
+2026-05-14,Los Arrayanes,occidente,yuca,178.21,kilos,130488.26,revision equipo,Jorge
+2026-05-15,La Esperanza,occidente,leche,84.53,litros,148318.56,sin novedad,Camila
+2026-05-16,Los Arrayanes,norte,leche,54.51,litros,47505.7,lluvia,Carlos
+2026-05-17,El Progreso,occidente,maiz,176.4,kilos,216768.38,normal,Marta
+2026-05-18,La Pradera,norte,maiz,248.39,kilos,300948.38,sin novedad,Sofia
+2026-05-19,Santa Clara,oriente,yuca,0,kilos,0.0,baja produccion,Camila
+2026-05-20,Santa Clara,norte,yuca,73.63,kilos,89163.35,alta demanda,Sofia
+2026-05-21,La Pradera,sur,maiz,303.51,kilos,324891.98,alta demanda,Diego
+2026-05-22,Santa Clara,oriente,yuca,230.28,kilos,400669.18,revision equipo,Sofia
+2026-05-23,La Pradera,sur,huevos,168.94,unidades,256582.9,dato revisado,Carlos
+2026-05-24,La Esperanza,sur,maiz,213.74,kilos,355347.25,baja produccion,Diego
+2026-05-25,Monte Verde,occidente,yuca,160.9,kilos,280010.2,ajuste manual,Luis
+2026-05-26,La Pradera,occidente,leche,53.06,litros,124964.18,ajuste manual,Camila
+2026-05-27,La Pradera,oriente,leche,76.28,litros,85311.92,dato revisado,Luis
+2026-05-28,Los Arrayanes,occidente,maiz,187.32,kilos,439417.73,normal,Marta
+2026-05-29,Los Arrayanes,sur,huevos,130.52,unidades,292873.68,sin novedad,Luis
+2026-05-30,La Esperanza,occidente,huevos,78.34,unidades,54872.9,sin novedad,Sofia
+2026-05-31,Monte Verde,norte,huevos,78.68,unidades,169845.49,normal,Sofia
+2026-06-01,Los Arrayanes,occidente,huevos,180.45,unidades,359300.21,baja produccion,Camila
+2026-06-02,La Esperanza,norte,yuca,56.55,kilos,64512.74,normal,Luis
+2026-06-03,La Esperanza,norte,yuca,63.54,kilos,143638.87,dato revisado,Ana
+2026-06-04,Monte Verde,sur,maiz,263.88,kilos,623742.57,revision equipo,Jorge
+2026-06-05,La Pradera,norte,huevos,58.61,unidades,137925.51,alta demanda,Ana
+2026-06-06,La Esperanza,oriente,leche,50.57,litros,45224.89,normal,Marta
+2026-06-07,La Esperanza,occidente,leche,23.53,litros,44030.94,dato revisado,Jorge
+2026-06-08,La Pradera,norte,leche,40.53,litros,63143.82,sin novedad,Luis
+2026-06-09,Los Arrayanes,norte,yuca,64.39,kilos,91380.44,baja produccion,Camila
+2026-06-10,Monte Verde,norte,maiz,327.03,kilos,559815.99,normal,Diego
+2026-06-11,La Esperanza,occidente,maiz,240.27,kilos,557376.53,alta demanda,Jorge
+2026-06-12,Santa Clara,occidente,yuca,199.72,kilos,458937.51,revision equipo,Sofia
+2026-06-13,Los Arrayanes,sur,huevos,37.19,unidades,51155.49,dato revisado,Diego
+2026-06-14,Santa Clara,norte,maiz,186.84,kilos,388294.57,normal,Ana
+2026-06-15,El Progreso,oriente,maiz,239.29,kilos,219702.05,baja produccion,Ana
+2026-06-16,Monte Verde,oriente,maiz,294.34,kilos,288288.77,revision equipo,Marta
+2026-06-17,Monte Verde,occidente,huevos,94.64,unidades,229838.66,lluvia,Ana
+2026-06-18,El Progreso,sur,maiz,199.28,kilos,193670.2,dato revisado,Jorge
+2026-06-19,La Esperanza,sur,leche,25.88,litros,43450.11,alta demanda,Jorge
+2026-06-20,Santa Clara,occidente,maiz,143.46,kilos,149351.76,baja produccion,Carlos
+2026-06-21,La Pradera,sur,huevos,33.88,unidades,43330.37,sin novedad,Marta
+2026-06-22,Santa Clara,occidente,huevos,85.45,unidades,167942.55,sin novedad,Diego
+2026-06-23,Monte Verde,sur,leche,42.08,litros,66617.61,dato revisado,Jorge
+2026-06-24,Santa Clara,occidente,huevos,162.7,unidades,189869.5,lluvia,Diego
+2026-06-25,Los Arrayanes,occidente,leche,0,litros,0.0,ajuste manual,Carlos
+2026-05-01,Monte Verde,sur,leche,38.41,litros,94907.53,normal,Camila
+2026-05-02,Monte Verde,sur,yuca,51.61,kilos,125415.35,normal,Marta
+2026-05-03,Santa Clara,oriente,huevos,31.45,unidades,36957.27,alta demanda,Marta
+2026-05-04,Los Arrayanes,oriente,leche,23.29,litros,43494.99,revision equipo,Ana
+2026-05-05,Monte Verde,oriente,yuca,133.61,kilos,150149.07,lluvia,Luis
+2026-05-06,Los Arrayanes,occidente,yuca,248.9,kilos,171870.15,sin novedad,Jorge
+2026-05-07,Santa Clara,occidente,huevos,48.74,unidades,40456.08,revision equipo,Marta
+2026-05-08,Santa Clara,occidente,leche,42.68,litros,51692.52,normal,Ana
+2026-05-09,Monte Verde,oriente,huevos,157.87,unidades,153267.94,alta demanda,Carlos
+2026-05-10,Los Arrayanes,occidente,maiz,217.78,kilos,348138.54,baja produccion,Ana
+2026-05-11,Monte Verde,sur,huevos,115.61,unidades,191999.11,alta demanda,Camila
+2026-05-12,La Esperanza,norte,huevos,170.81,unidades,183461.66,ajuste manual,Jorge
+2026-05-13,Monte Verde,oriente,yuca,69.63,kilos,70120.01,dato revisado,Camila
+2026-05-14,La Pradera,oriente,yuca,0,kilos,0.0,baja produccion,Camila
+2026-05-15,El Progreso,oriente,leche,50.55,litros,92947.49,lluvia,Sofia
+2026-05-16,Santa Clara,sur,leche,63.43,litros,97637.16,dato revisado,Marta
+2026-05-17,Monte Verde,norte,maiz,274.77,kilos,573207.23,dato revisado,Jorge
+2026-05-18,La Esperanza,occidente,leche,78.11,litros,66201.77,lluvia,Marta
+2026-05-19,Santa Clara,occidente,huevos,73.68,unidades,158222.61,alta demanda,Marta
+2026-05-20,La Pradera,norte,leche,42.06,litros,62138.81,alta demanda,Marta
+2026-05-21,El Progreso,occidente,yuca,134.52,kilos,138440.55,sin novedad,Diego
+2026-05-22,La Esperanza,sur,yuca,0,kilos,0.0,sin novedad,Sofia
+2026-05-23,Monte Verde,sur,maiz,81.72,kilos,177610.42,revision equipo,Diego
+2026-05-24,Santa Clara,occidente,yuca,120.32,kilos,300163.46,normal,Marta
+2026-05-25,Los Arrayanes,sur,maiz,304.61,kilos,668781.4,alta demanda,Camila
+2026-05-26,Santa Clara,norte,maiz,133.76,kilos,177588.83,sin novedad,Jorge
+2026-05-27,La Esperanza,oriente,maiz,182.84,kilos,385426.07,sin novedad,Luis
+2026-05-28,La Esperanza,sur,yuca,151.74,kilos,367897.1,alta demanda,Sofia
+2026-05-29,El Progreso,occidente,huevos,160.37,unidades,227947.0,lluvia,Marta
+2026-05-30,La Pradera,oriente,maiz,243.59,kilos,414596.23,revision equipo,Sofia
+2026-05-31,Los Arrayanes,norte,leche,34.63,litros,25555.24,normal,Luis
+2026-06-01,Monte Verde,occidente,yuca,91.21,kilos,119557.87,lluvia,Sofia
+2026-06-02,La Esperanza,oriente,leche,57.46,litros,78296.73,baja produccion,Carlos
+2026-06-03,El Progreso,norte,maiz,181.85,kilos,341991.45,ajuste manual,Luis
+2026-06-04,Monte Verde,occidente,huevos,180.3,unidades,327150.45,ajuste manual,Diego
+2026-06-05,La Pradera,occidente,yuca,99.71,kilos,229158.39,ajuste manual,Camila
+2026-06-06,Monte Verde,oriente,yuca,65.17,kilos,91236.45,ajuste manual,Marta
+2026-06-07,La Pradera,norte,yuca,209.52,kilos,417545.47,revision equipo,Marta
+2026-06-08,El Progreso,sur,yuca,208.95,kilos,240765.16,alta demanda,Luis
+2026-06-09,Santa Clara,oriente,leche,74.6,litros,49616.04,alta demanda,Camila
+2026-06-10,La Pradera,occidente,huevos,74.84,unidades,101587.43,revision equipo,Marta
+2026-06-11,Santa Clara,norte,maiz,101.26,kilos,127610.65,revision equipo,Diego
+2026-06-12,La Pradera,sur,maiz,204.25,kilos,431556.83,lluvia,Luis
+2026-06-13,Monte Verde,oriente,leche,25.56,litros,35877.57,sin novedad,Luis
+2026-06-14,Monte Verde,oriente,leche,59.98,litros,72126.21,alta demanda,Ana
+2026-06-15,Los Arrayanes,occidente,leche,24.79,litros,51428.44,sin novedad,Ana
+2026-06-16,La Esperanza,oriente,leche,79.9,litros,58504.67,dato revisado,Sofia
+2026-06-17,Monte Verde,occidente,huevos,125.15,unidades,288097.8,revision equipo,Luis
+2026-06-18,La Pradera,sur,yuca,71.55,kilos,128621.63,normal,Jorge
+2026-06-19,El Progreso,occidente,leche,30.23,litros,56316.48,lluvia,Marta
+2026-06-20,Monte Verde,occidente,yuca,212.0,kilos,403783.12,dato revisado,Sofia
+2026-06-21,La Esperanza,occidente,huevos,0,unidades,0.0,revision equipo,Marta
+2026-06-22,Santa Clara,norte,maiz,314.3,kilos,766266.0,dato revisado,Carlos
+2026-06-23,La Pradera,sur,maiz,298.04,kilos,268005.9,revision equipo,Carlos
+2026-06-24,Los Arrayanes,oriente,leche,40.94,litros,38089.86,alta demanda,Jorge
+2026-06-25,Monte Verde,oriente,leche,61.33,litros,99275.23,alta demanda,Carlos
+2026-05-01,El Progreso,oriente,leche,55.64,litros,61299.85,baja produccion,Ana
+2026-05-02,La Esperanza,sur,huevos,173.29,unidades,392581.65,lluvia,Jorge
+2026-05-03,Los Arrayanes,oriente,leche,74.04,litros,73987.04,dato revisado,Ana
+2026-05-04,Los Arrayanes,norte,maiz,292.62,kilos,674515.95,alta demanda,Luis
+2026-05-05,La Esperanza,sur,leche,62.49,litros,66768.26,sin novedad,Ana
+2026-05-06,El Progreso,occidente,maiz,110.02,kilos,148602.98,baja produccion,Diego
+2026-05-07,La Pradera,sur,leche,84.75,litros,114098.83,baja produccion,Ana
+2026-05-08,La Pradera,occidente,yuca,210.6,kilos,302974.37,sin novedad,Marta
+2026-05-09,Monte Verde,oriente,leche,48.05,litros,79159.42,ajuste manual,Carlos
+2026-05-10,La Pradera,sur,maiz,83.58,kilos,205957.15,sin novedad,Carlos
+2026-05-11,Los Arrayanes,sur,yuca,144.28,kilos,199238.4,alta demanda,Ana
+2026-05-12,Monte Verde,oriente,huevos,79.57,unidades,52524.52,dato revisado,Sofia
+2026-05-13,La Esperanza,oriente,yuca,170.48,kilos,276192.88,revision equipo,Jorge
+2026-05-14,El Progreso,occidente,maiz,209.96,kilos,377382.03,revision equipo,Camila
+2026-05-15,Santa Clara,norte,maiz,188.36,kilos,328637.52,dato revisado,Sofia
+2026-05-16,La Pradera,occidente,leche,67.76,litros,98989.69,sin novedad,Marta
+2026-05-17,La Pradera,oriente,huevos,91.83,unidades,63062.47,baja produccion,Camila
+2026-05-18,Los Arrayanes,oriente,huevos,101.6,unidades,150330.89,normal,Diego
+2026-05-19,Los Arrayanes,occidente,yuca,134.65,kilos,219418.43,lluvia,Diego
+2026-05-20,Santa Clara,norte,yuca,183.46,kilos,242629.37,ajuste manual,Luis
+2026-05-21,Los Arrayanes,occidente,huevos,137.6,unidades,290804.76,alta demanda,Jorge
+2026-05-22,El Progreso,sur,leche,68.19,litros,77255.98,lluvia,Carlos
+2026-05-23,El Progreso,norte,maiz,212.71,kilos,478413.57,normal,Luis
+2026-05-24,Santa Clara,sur,huevos,138.21,unidades,218250.55,sin novedad,Camila
+2026-05-25,Los Arrayanes,oriente,huevos,70.96,unidades,168527.31,sin novedad,Luis
+2026-05-26,Monte Verde,oriente,yuca,231.01,kilos,549426.1,baja produccion,Jorge
+2026-05-27,Santa Clara,sur,leche,63.67,litros,70437.73,normal,Jorge
+2026-05-28,El Progreso,norte,leche,36.44,litros,67392.19,baja produccion,Luis
+2026-05-29,Los Arrayanes,oriente,yuca,100.29,kilos,235768.66,revision equipo,Camila
+2026-05-30,La Pradera,oriente,leche,26.39,litros,20563.78,sin novedad,Sofia
+2026-05-31,Santa Clara,occidente,yuca,88.18,kilos,74948.75,sin novedad,Ana
+2026-06-01,La Pradera,norte,yuca,109.69,kilos,269091.0,baja produccion,Marta
+2026-06-02,Monte Verde,occidente,yuca,186.88,kilos,141370.88,alta demanda,Marta
+2026-06-03,La Esperanza,oriente,huevos,90.89,unidades,196015.88,revision equipo,Marta
+2026-06-04,Monte Verde,sur,huevos,0,unidades,0.0,lluvia,Camila
+2026-06-05,Monte Verde,oriente,leche,30.69,litros,44384.38,sin novedad,Marta
+2026-06-06,La Pradera,sur,leche,77.22,litros,77148.8,baja produccion,Marta
+2026-06-07,Monte Verde,oriente,leche,36.63,litros,55238.12,revision equipo,Carlos
+2026-06-08,El Progreso,sur,huevos,127.76,unidades,144898.1,lluvia,Camila
+2026-06-09,El Progreso,norte,maiz,291.71,kilos,310323.15,lluvia,Sofia
+2026-06-10,Monte Verde,oriente,yuca,223.16,kilos,322958.78,sin novedad,Luis
+2026-06-11,El Progreso,oriente,leche,27.14,litros,38106.69,ajuste manual,Luis
+2026-06-12,Los Arrayanes,sur,huevos,143.38,unidades,220076.79,baja produccion,Jorge
+2026-06-13,Monte Verde,oriente,huevos,40.9,unidades,29678.44,baja produccion,Luis
+2026-06-14,El Progreso,oriente,huevos,55.21,unidades,103880.04,normal,Carlos
+2026-06-15,Santa Clara,occidente,huevos,103.35,unidades,243886.79,sin novedad,Diego
+2026-06-16,La Esperanza,norte,yuca,146.07,kilos,121214.3,sin novedad,Marta
+2026-06-17,La Esperanza,sur,leche,59.16,litros,121867.89,sin novedad,Marta
+2026-06-18,Los Arrayanes,sur,yuca,230.99,kilos,246821.29,dato revisado,Jorge
+2026-06-19,La Esperanza,norte,huevos,68.03,unidades,108926.39,revision equipo,Camila
+2026-06-20,El Progreso,sur,yuca,104.68,kilos,242705.43,baja produccion,Jorge
+2026-06-21,La Pradera,oriente,maiz,0,kilos,0.0,ajuste manual,Luis
+2026-06-22,Los Arrayanes,sur,maiz,295.03,kilos,544273.4,sin novedad,Sofia
+2026-06-23,La Esperanza,sur,yuca,149.78,kilos,279942.56,alta demanda,Sofia
+2026-06-24,Santa Clara,sur,huevos,43.13,unidades,50001.4,normal,Camila
+2026-06-25,La Pradera,norte,yuca,196.73,kilos,355398.27,revision equipo,Camila
+2026-05-01,La Esperanza,norte,maiz,0,kilos,0.0,lluvia,Luis
+2026-05-02,El Progreso,occidente,maiz,288.25,kilos,429311.9,dato revisado,Ana
+2026-05-03,El Progreso,oriente,leche,61.28,litros,143757.6,dato revisado,Camila
+2026-05-04,Monte Verde,oriente,huevos,89.36,unidades,178669.8,alta demanda,Diego
+2026-05-05,El Progreso,sur,yuca,251.63,kilos,401981.35,lluvia,Sofia
+2026-05-06,Santa Clara,norte,leche,32.16,litros,28997.96,dato revisado,Marta
+2026-05-07,El Progreso,oriente,leche,52.87,litros,90331.2,lluvia,Sofia
+2026-05-08,Los Arrayanes,oriente,leche,82.93,litros,60660.23,normal,Carlos
+2026-05-09,Santa Clara,occidente,leche,50.71,litros,83682.79,baja produccion,Camila
+2026-05-10,La Esperanza,sur,maiz,309.98,kilos,541802.99,revision equipo,Carlos
+2026-05-11,La Pradera,oriente,huevos,154.46,unidades,130621.2,ajuste manual,Luis
+2026-05-12,El Progreso,norte,leche,63.71,litros,123556.43,ajuste manual,Carlos
+2026-05-13,El Progreso,occidente,huevos,168.19,unidades,227229.13,dato revisado,Diego
+2026-05-14,La Pradera,norte,leche,58.75,litros,138289.1,revision equipo,Camila
+2026-05-15,Los Arrayanes,oriente,maiz,144.95,kilos,344333.97,revision equipo,Camila
+2026-05-16,La Esperanza,oriente,yuca,242.75,kilos,577886.5,dato revisado,Sofia
+2026-05-17,Monte Verde,oriente,leche,34.51,litros,44947.09,baja produccion,Sofia
+2026-05-18,El Progreso,norte,yuca,126.33,kilos,304876.96,baja produccion,Sofia
+2026-05-19,Monte Verde,oriente,leche,44.6,litros,92063.78,alta demanda,Marta
+2026-05-20,El Progreso,norte,maiz,325.86,kilos,672647.79,revision equipo,Luis
+2026-05-21,Santa Clara,occidente,yuca,129.84,kilos,322794.74,ajuste manual,Marta
+2026-05-22,El Progreso,sur,huevos,73.11,unidades,111500.94,ajuste manual,Luis
+2026-05-23,Santa Clara,sur,huevos,133.91,unidades,140556.77,revision equipo,Camila
+2026-05-24,Monte Verde,sur,maiz,284.56,kilos,342248.44,sin novedad,Carlos
+2026-05-25,El Progreso,sur,yuca,79.16,kilos,89137.16,alta demanda,Ana
+2026-05-26,El Progreso,oriente,yuca,96.08,kilos,178968.46,lluvia,Carlos
+2026-05-27,Monte Verde,norte,leche,29.87,litros,22343.9,revision equipo,Luis
+2026-05-28,Santa Clara,occidente,yuca,179.31,kilos,224275.18,alta demanda,Luis
+2026-05-29,La Pradera,oriente,maiz,289.27,kilos,450576.98,sin novedad,Jorge
+2026-05-30,La Esperanza,norte,leche,67.35,litros,91226.55,normal,Diego
+2026-05-31,La Esperanza,oriente,huevos,111.42,unidades,169195.96,alta demanda,Ana
+2026-06-01,La Esperanza,norte,yuca,126.63,kilos,183492.26,alta demanda,Camila
+2026-06-02,La Esperanza,sur,yuca,75.87,kilos,49837.06,dato revisado,Sofia
+2026-06-03,La Pradera,norte,leche,32.38,litros,55577.24,alta demanda,Marta
+2026-06-04,La Esperanza,sur,yuca,207.39,kilos,351983.46,alta demanda,Diego
+2026-06-05,La Pradera,sur,huevos,184.79,unidades,453108.3,normal,Diego
+2026-06-06,La Esperanza,oriente,leche,33.76,litros,79449.1,ajuste manual,Diego
+2026-06-07,Los Arrayanes,oriente,leche,65.85,litros,157208.9,revision equipo,Sofia
+2026-06-08,El Progreso,occidente,yuca,54.95,kilos,38228.33,baja produccion,Diego
+2026-06-09,Monte Verde,norte,yuca,231.03,kilos,302503.86,revision equipo,Sofia
+2026-06-10,Santa Clara,oriente,yuca,124.72,kilos,164116.09,dato revisado,Luis
+2026-06-11,Santa Clara,occidente,huevos,100.07,unidades,97624.12,dato revisado,Ana
+2026-06-12,La Pradera,oriente,leche,34.43,litros,36055.73,dato revisado,Carlos
+2026-06-13,Santa Clara,oriente,maiz,150.98,kilos,203805.64,alta demanda,Camila
+2026-06-14,Santa Clara,oriente,yuca,172.83,kilos,380214.94,sin novedad,Sofia
+2026-06-15,El Progreso,sur,yuca,153.11,kilos,323505.05,revision equipo,Ana
+2026-06-16,Monte Verde,norte,maiz,215.14,kilos,328110.86,baja produccion,Luis
+2026-06-17,Santa Clara,norte,maiz,118.97,kilos,84394.22,lluvia,Camila
+2026-06-18,El Progreso,oriente,yuca,88.94,kilos,206847.8,alta demanda,Luis
+2026-06-19,Monte Verde,occidente,huevos,119.2,unidades,268358.73,dato revisado,Diego
+2026-06-20,La Pradera,sur,huevos,132.79,unidades,170283.7,alta demanda,Sofia
+2026-06-21,Los Arrayanes,oriente,yuca,151.5,kilos,161451.35,sin novedad,Jorge
+2026-06-22,Monte Verde,sur,maiz,242.3,kilos,190788.94,dato revisado,Jorge
+2026-06-23,El Progreso,norte,maiz,226.51,kilos,507220.83,normal,Ana
+2026-06-24,La Pradera,sur,yuca,154.81,kilos,344014.88,lluvia,Ana
+2026-06-25,La Esperanza,norte,maiz,266.81,kilos,253024.83,normal,Sofia
+2026-05-01,La Esperanza,occidente,maiz,152.5,kilos,326062.37,alta demanda,Jorge
+2026-05-02,Los Arrayanes,sur,huevos,122.91,unidades,222994.93,alta demanda,Jorge
+2026-05-03,El Progreso,norte,huevos,187.71,unidades,159002.94,ajuste manual,Carlos
+2026-05-04,La Pradera,norte,maiz,112.95,kilos,94588.49,normal,Carlos
+2026-05-05,La Pradera,sur,leche,36.56,litros,73325.46,baja produccion,Ana
+2026-05-06,Los Arrayanes,oriente,yuca,210.78,kilos,489197.8,alta demanda,Jorge
+2026-05-07,La Esperanza,oriente,huevos,104.43,unidades,218247.41,alta demanda,Jorge
+2026-05-08,La Esperanza,occidente,maiz,230.62,kilos,245948.84,lluvia,Ana
+2026-05-09,La Pradera,occidente,leche,35.27,litros,85102.07,ajuste manual,Sofia
+2026-05-10,La Esperanza,sur,huevos,93.94,unidades,62029.71,ajuste manual,Marta
+2026-05-11,Santa Clara,oriente,maiz,260.57,kilos,606874.42,sin novedad,Camila
+2026-05-12,Los Arrayanes,oriente,leche,64.13,litros,54955.87,ajuste manual,Jorge
+2026-05-13,Los Arrayanes,sur,maiz,270.85,kilos,410203.88,dato revisado,Jorge
+2026-05-14,Los Arrayanes,oriente,maiz,275.43,kilos,258827.68,lluvia,Diego
+2026-05-15,Monte Verde,norte,huevos,71.82,unidades,47699.91,lluvia,Marta
+2026-05-16,La Esperanza,oriente,leche,73.79,litros,164400.06,ajuste manual,Carlos
+2026-05-17,Santa Clara,norte,leche,24.54,litros,31387.78,baja produccion,Carlos
+2026-05-18,La Pradera,occidente,huevos,160.12,unidades,156415.95,revision equipo,Jorge
+2026-05-19,Santa Clara,sur,maiz,205.54,kilos,180706.71,ajuste manual,Ana
+2026-05-20,El Progreso,norte,yuca,233.71,kilos,476092.9,baja produccion,Sofia
+2026-05-21,Santa Clara,oriente,leche,74.7,litros,77421.83,ajuste manual,Marta
+2026-05-22,La Esperanza,occidente,yuca,0,kilos,0.0,normal,Carlos
+2026-05-23,El Progreso,occidente,yuca,129.87,kilos,117907.55,baja produccion,Carlos
+2026-05-24,Los Arrayanes,norte,yuca,170.58,kilos,148871.27,baja produccion,Ana
+2026-05-25,Monte Verde,oriente,leche,32.79,litros,44510.3,dato revisado,Sofia
+2026-05-26,El Progreso,oriente,huevos,83.34,unidades,202523.38,baja produccion,Luis
+2026-05-27,La Pradera,sur,maiz,116.94,kilos,141846.76,revision equipo,Jorge
+2026-05-28,Los Arrayanes,occidente,leche,67.31,litros,91746.23,lluvia,Marta
+2026-05-29,Los Arrayanes,occidente,yuca,67.25,kilos,89189.97,lluvia,Diego
+2026-05-30,Los Arrayanes,oriente,maiz,118.48,kilos,181236.02,normal,Diego
+2026-05-31,La Esperanza,occidente,yuca,87.67,kilos,186557.06,revision equipo,Jorge
+2026-06-01,Santa Clara,oriente,yuca,154.69,kilos,323097.68,baja produccion,Luis
+2026-06-02,Santa Clara,sur,yuca,108.79,kilos,230563.2,revision equipo,Carlos
+2026-06-03,Los Arrayanes,sur,leche,74.16,litros,116196.32,baja produccion,Diego
+2026-06-04,La Esperanza,sur,maiz,177.23,kilos,242223.62,lluvia,Camila
+2026-06-05,Monte Verde,oriente,yuca,257.27,kilos,383546.16,normal,Carlos
+2026-06-06,La Pradera,norte,leche,75.27,litros,144376.08,baja produccion,Camila
+2026-06-07,Los Arrayanes,sur,huevos,81.1,unidades,104769.78,baja produccion,Sofia
+2026-06-08,Los Arrayanes,occidente,huevos,108.84,unidades,250714.67,baja produccion,Carlos
+2026-06-09,Monte Verde,oriente,huevos,108.65,unidades,179761.49,alta demanda,Sofia
+2026-06-10,Los Arrayanes,norte,maiz,227.95,kilos,262166.71,sin novedad,Diego
+2026-06-11,Santa Clara,occidente,leche,78.51,litros,129161.36,sin novedad,Jorge
+2026-06-12,La Pradera,occidente,huevos,123.82,unidades,98033.77,normal,Marta
+2026-06-13,La Esperanza,occidente,maiz,165.73,kilos,165337.42,ajuste manual,Sofia
+2026-06-14,El Progreso,norte,huevos,168.51,unidades,136808.79,dato revisado,Camila
+2026-06-15,La Esperanza,occidente,huevos,127.77,unidades,215294.43,normal,Carlos
+2026-06-16,La Esperanza,oriente,huevos,56.21,unidades,98916.87,revision equipo,Marta
+2026-06-17,Monte Verde,occidente,maiz,85.99,kilos,190250.35,alta demanda,Camila
+2026-06-18,Monte Verde,occidente,maiz,229.41,kilos,154896.12,dato revisado,Diego
+2026-06-19,La Pradera,sur,huevos,75.63,unidades,70130.67,sin novedad,Marta
+2026-06-20,La Esperanza,occidente,maiz,186.96,kilos,221135.16,sin novedad,Luis
+2026-06-21,Monte Verde,sur,maiz,209.05,kilos,439395.72,dato revisado,Carlos
+2026-06-22,El Progreso,norte,maiz,208.14,kilos,219614.14,normal,Luis
+2026-06-23,Los Arrayanes,norte,maiz,164.34,kilos,306917.96,dato revisado,Carlos
+2026-06-24,La Pradera,oriente,leche,0,litros,0.0,baja produccion,Marta
+2026-06-25,El Progreso,sur,leche,0,litros,0.0,normal,Carlos
+2026-05-01,Monte Verde,occidente,leche,0,litros,0.0,dato revisado,Sofia
+2026-05-02,Santa Clara,norte,huevos,49.87,unidades,56412.9,dato revisado,Carlos
+2026-05-03,El Progreso,norte,maiz,320.88,kilos,433064.48,normal,Jorge
+2026-05-04,Monte Verde,norte,leche,69.17,litros,129201.98,baja produccion,Ana
+2026-05-05,La Pradera,sur,leche,62.67,litros,95039.02,revision equipo,Sofia
+2026-05-06,La Pradera,oriente,maiz,319.49,kilos,656369.36,alta demanda,Ana
+2026-05-07,La Esperanza,sur,leche,58.76,litros,98441.72,ajuste manual,Luis
+2026-05-08,Monte Verde,occidente,maiz,93.65,kilos,93013.18,revision equipo,Ana
+2026-05-09,Monte Verde,occidente,huevos,74.76,unidades,124559.94,revision equipo,Sofia
+2026-05-10,Santa Clara,norte,leche,73.45,litros,96028.05,revision equipo,Ana
+2026-05-11,El Progreso,norte,yuca,137.75,kilos,218761.7,ajuste manual,Jorge
+2026-05-12,Los Arrayanes,occidente,maiz,193.9,kilos,470243.76,ajuste manual,Ana
+2026-05-13,Monte Verde,occidente,maiz,91.06,kilos,99720.73,dato revisado,Sofia
+2026-05-14,Los Arrayanes,norte,leche,52.53,litros,42068.61,alta demanda,Ana
+2026-05-15,La Esperanza,norte,huevos,135.28,unidades,205193.31,baja produccion,Camila
+2026-05-16,Los Arrayanes,occidente,maiz,248.8,kilos,335718.7,dato revisado,Carlos
+2026-05-17,Los Arrayanes,oriente,maiz,136.01,kilos,277055.34,baja produccion,Sofia
+2026-05-18,Santa Clara,norte,yuca,93.06,kilos,225899.23,baja produccion,Luis
+2026-05-19,Santa Clara,oriente,huevos,65.66,unidades,46904.96,dato revisado,Marta
+2026-05-20,Los Arrayanes,oriente,huevos,156.99,unidades,253728.07,dato revisado,Camila
+2026-05-21,La Esperanza,occidente,yuca,169.08,kilos,343509.35,alta demanda,Carlos
+2026-05-22,Santa Clara,occidente,yuca,130.91,kilos,251695.12,ajuste manual,Carlos
+2026-05-23,La Pradera,sur,huevos,62.74,unidades,62770.31,lluvia,Marta
+2026-05-24,Monte Verde,oriente,leche,84.7,litros,55737.05,ajuste manual,Carlos
+2026-05-25,El Progreso,sur,huevos,127.23,unidades,194876.48,revision equipo,Luis
+2026-05-26,El Progreso,occidente,leche,48.61,litros,113256.77,dato revisado,Jorge
+2026-05-27,Los Arrayanes,sur,leche,58.63,litros,40631.4,normal,Ana
+2026-05-28,Santa Clara,sur,maiz,287.78,kilos,438917.41,dato revisado,Camila
+2026-05-29,Monte Verde,occidente,huevos,65.59,unidades,117307.1,ajuste manual,Diego
+2026-05-30,El Progreso,occidente,leche,39.74,litros,78882.91,normal,Carlos
+2026-05-31,Monte Verde,occidente,yuca,51.16,kilos,34888.69,revision equipo,Ana
+2026-06-01,La Esperanza,oriente,leche,61.71,litros,59231.21,normal,Ana
+2026-06-02,Monte Verde,oriente,yuca,210.99,kilos,146418.4,lluvia,Diego
+2026-06-03,La Esperanza,sur,maiz,244.47,kilos,229046.9,baja produccion,Jorge
+2026-06-04,La Esperanza,occidente,leche,37.42,litros,59189.14,alta demanda,Jorge
+2026-06-05,Los Arrayanes,norte,leche,56.92,litros,134221.57,alta demanda,Camila
+2026-06-06,Monte Verde,occidente,maiz,89.93,kilos,117145.04,baja produccion,Camila
+2026-06-07,La Esperanza,occidente,leche,73.34,litros,135592.12,dato revisado,Marta
+2026-06-08,El Progreso,oriente,huevos,135.22,unidades,260508.36,alta demanda,Carlos
+2026-06-09,Los Arrayanes,sur,leche,44.95,litros,40595.93,revision equipo,Sofia
+2026-06-10,El Progreso,occidente,leche,54.9,litros,79817.8,lluvia,Jorge
+2026-06-11,El Progreso,oriente,huevos,186.08,unidades,305394.05,sin novedad,Marta
+2026-06-12,La Pradera,occidente,yuca,159.69,kilos,287027.68,normal,Luis
+2026-06-13,Monte Verde,oriente,leche,62.78,litros,133002.09,ajuste manual,Marta
+2026-06-14,Santa Clara,oriente,huevos,142.67,unidades,259550.65,lluvia,Camila
+2026-06-15,La Esperanza,occidente,maiz,160.09,kilos,249295.46,revision equipo,Luis
+2026-06-16,El Progreso,norte,maiz,139.74,kilos,348347.24,ajuste manual,Camila
+2026-06-17,Santa Clara,oriente,huevos,33.74,unidades,80350.61,revision equipo,Luis
+2026-06-18,La Pradera,occidente,maiz,217.46,kilos,152111.38,alta demanda,Luis
+2026-06-19,La Pradera,norte,huevos,147.24,unidades,227511.68,alta demanda,Diego
+2026-06-20,El Progreso,occidente,huevos,169.12,unidades,296768.85,sin novedad,Carlos
+2026-06-21,El Progreso,norte,leche,43.41,litros,93210.42,revision equipo,Carlos
+2026-06-22,Monte Verde,occidente,yuca,127.03,kilos,258869.67,sin novedad,Marta
+2026-06-23,Santa Clara,occidente,maiz,170.15,kilos,139034.53,normal,Ana
+2026-06-24,Monte Verde,sur,maiz,221.75,kilos,414364.95,baja produccion,Marta
+2026-06-25,El Progreso,occidente,maiz,236.15,kilos,428503.27,dato revisado,Carlos
+2026-05-01,Los Arrayanes,oriente,maiz,131.65,kilos,260581.52,baja produccion,Camila
+2026-05-02,Monte Verde,sur,huevos,177.96,unidades,374190.04,lluvia,Marta
+2026-05-03,El Progreso,sur,leche,28.75,litros,64649.32,lluvia,Camila
+2026-05-04,Monte Verde,oriente,yuca,100.94,kilos,218089.07,normal,Luis
+2026-05-05,La Esperanza,norte,yuca,0,kilos,0.0,lluvia,Ana
+2026-05-06,Los Arrayanes,occidente,maiz,96.16,kilos,140442.98,sin novedad,Diego
+2026-05-07,La Esperanza,occidente,yuca,218.83,kilos,296993.99,baja produccion,Luis
+2026-05-08,La Esperanza,norte,leche,0,litros,0.0,sin novedad,Ana
+2026-05-09,La Pradera,oriente,leche,69.4,litros,104248.82,lluvia,Luis
+2026-05-10,La Esperanza,norte,huevos,116.33,unidades,119768.17,sin novedad,Diego
+2026-05-11,Monte Verde,sur,huevos,98.94,unidades,80358.54,baja produccion,Diego
+2026-05-12,La Esperanza,sur,huevos,83.21,unidades,125032.59,baja produccion,Carlos
+2026-05-13,El Progreso,oriente,huevos,105.1,unidades,110284.35,dato revisado,Jorge
+2026-05-14,Santa Clara,norte,yuca,83.19,kilos,135946.87,lluvia,Carlos
+2026-05-15,Monte Verde,oriente,maiz,215.58,kilos,441529.48,revision equipo,Marta
+2026-05-16,Santa Clara,sur,maiz,86.39,kilos,137012.89,alta demanda,Diego
+2026-05-17,Santa Clara,oriente,maiz,209.23,kilos,278893.67,ajuste manual,Luis
+2026-05-18,El Progreso,oriente,yuca,193.44,kilos,347785.32,normal,Diego
+2026-05-19,Monte Verde,occidente,yuca,0,kilos,0.0,revision equipo,Marta
+2026-05-20,Santa Clara,occidente,yuca,256.05,kilos,482723.09,alta demanda,Jorge
+2026-05-21,Santa Clara,sur,huevos,173.18,unidades,403876.22,lluvia,Camila
+2026-05-22,Monte Verde,sur,leche,35.8,litros,54132.38,normal,Carlos
+2026-05-23,El Progreso,sur,leche,42.59,litros,36630.11,ajuste manual,Jorge
+2026-05-24,La Esperanza,occidente,yuca,148.17,kilos,120584.8,normal,Marta
+2026-05-25,La Pradera,occidente,leche,54.02,litros,67283.9,lluvia,Diego
+2026-05-26,Santa Clara,sur,leche,65.09,litros,85957.15,baja produccion,Carlos
+2026-05-27,Los Arrayanes,occidente,huevos,189.48,unidades,380036.98,ajuste manual,Jorge
+2026-05-28,El Progreso,occidente,huevos,47.02,unidades,58427.64,ajuste manual,Jorge
+2026-05-29,Monte Verde,occidente,maiz,102.68,kilos,91581.41,ajuste manual,Luis
+2026-05-30,El Progreso,oriente,maiz,102.55,kilos,226854.61,ajuste manual,Jorge
+2026-05-31,El Progreso,occidente,leche,42.73,litros,35302.12,ajuste manual,Marta
+2026-06-01,La Esperanza,occidente,huevos,73.7,unidades,181858.57,normal,Marta
+2026-06-02,Monte Verde,norte,yuca,209.49,kilos,277846.67,sin novedad,Luis
+2026-06-03,Santa Clara,oriente,yuca,125.31,kilos,276941.47,ajuste manual,Marta
+2026-06-04,Monte Verde,oriente,maiz,237.52,kilos,592833.09,dato revisado,Sofia
+2026-06-05,La Esperanza,norte,huevos,58.81,unidades,56702.1,lluvia,Ana
+2026-06-06,Santa Clara,norte,huevos,36.26,unidades,70557.98,dato revisado,Sofia
+2026-06-07,La Pradera,sur,huevos,98.3,unidades,78615.8,dato revisado,Marta
+2026-06-08,Santa Clara,norte,yuca,58.86,kilos,93575.52,revision equipo,Camila
+2026-06-09,Santa Clara,oriente,huevos,183.0,unidades,320348.46,alta demanda,Marta
+2026-06-10,Los Arrayanes,norte,huevos,159.4,unidades,145958.52,sin novedad,Diego
+2026-06-11,Los Arrayanes,oriente,yuca,150.57,kilos,359491.32,alta demanda,Carlos
+2026-06-12,Los Arrayanes,norte,huevos,101.79,unidades,94662.83,ajuste manual,Sofia
+2026-06-13,Monte Verde,norte,maiz,88.67,kilos,85139.88,revision equipo,Luis
+2026-06-14,La Esperanza,occidente,huevos,176.35,unidades,205464.77,lluvia,Ana
+2026-06-15,Santa Clara,sur,yuca,164.01,kilos,213061.67,alta demanda,Marta
+2026-06-16,Monte Verde,norte,maiz,271.88,kilos,617740.01,baja produccion,Carlos
+2026-06-17,La Esperanza,occidente,leche,27.06,litros,66281.64,baja produccion,Jorge
+2026-06-18,Los Arrayanes,occidente,leche,74.48,litros,147883.5,lluvia,Carlos
+2026-06-19,Santa Clara,occidente,leche,31.88,litros,36521.8,sin novedad,Carlos
+2026-06-20,Los Arrayanes,oriente,yuca,165.15,kilos,306750.09,revision equipo,Luis
+2026-06-21,Los Arrayanes,oriente,leche,66.85,litros,146122.39,revision equipo,Luis
+2026-06-22,La Esperanza,occidente,leche,32.84,litros,36954.8,sin novedad,Jorge
+2026-06-23,El Progreso,sur,maiz,278.01,kilos,658922.1,normal,Sofia
+2026-06-24,Santa Clara,sur,leche,44.33,litros,32039.16,lluvia,Marta
+2026-06-25,Santa Clara,occidente,yuca,252.41,kilos,274929.98,alta demanda,Sofia
+2026-05-01,La Esperanza,occidente,leche,38.1,litros,57529.02,revision equipo,Ana
+2026-05-02,Santa Clara,oriente,huevos,147.61,unidades,273334.53,ajuste manual,Luis
+2026-05-03,Monte Verde,norte,huevos,156.65,unidades,141823.54,ajuste manual,Sofia
+2026-05-04,Monte Verde,oriente,leche,65.24,litros,86550.29,normal,Ana
+2026-05-05,Monte Verde,sur,yuca,254.4,kilos,209568.42,dato revisado,Jorge
+2026-05-06,Santa Clara,oriente,leche,34.53,litros,47967.51,revision equipo,Carlos
+2026-05-07,La Esperanza,occidente,maiz,86.78,kilos,121019.31,ajuste manual,Carlos
+2026-05-08,Santa Clara,sur,yuca,116.15,kilos,284705.25,revision equipo,Camila
+2026-05-09,La Esperanza,oriente,maiz,199.49,kilos,388533.41,dato revisado,Luis
+2026-05-10,Monte Verde,sur,yuca,185.88,kilos,456198.21,alta demanda,Marta
+2026-05-11,El Progreso,norte,leche,50.83,litros,39666.05,lluvia,Diego
+2026-05-12,Monte Verde,occidente,maiz,130.23,kilos,93323.86,ajuste manual,Marta
+2026-05-13,El Progreso,norte,huevos,119.7,unidades,219366.69,alta demanda,Luis
+2026-05-14,Los Arrayanes,sur,maiz,152.54,kilos,277595.13,alta demanda,Sofia
+2026-05-15,La Pradera,sur,huevos,83.98,unidades,63130.71,sin novedad,Camila
+2026-05-16,Monte Verde,oriente,huevos,107.68,unidades,258632.51,sin novedad,Ana
+2026-05-17,La Pradera,sur,maiz,117.4,kilos,78693.96,baja produccion,Ana
+2026-05-18,Santa Clara,occidente,maiz,303.88,kilos,253976.01,normal,Marta
+2026-05-19,La Esperanza,sur,leche,31.44,litros,32582.32,baja produccion,Ana
+2026-05-20,Los Arrayanes,oriente,maiz,239.1,kilos,479974.01,alta demanda,Jorge
+2026-05-21,Los Arrayanes,occidente,maiz,299.98,kilos,394658.62,ajuste manual,Jorge
+2026-05-22,La Pradera,occidente,maiz,97.92,kilos,144227.64,lluvia,Diego
+2026-05-23,La Pradera,oriente,yuca,232.86,kilos,529384.15,dato revisado,Luis
+2026-05-24,Monte Verde,occidente,huevos,142.65,unidades,300608.67,dato revisado,Carlos
+2026-05-25,La Pradera,occidente,leche,26.76,litros,27355.61,dato revisado,Luis
+2026-05-26,Los Arrayanes,oriente,yuca,83.84,kilos,60883.37,lluvia,Carlos
+2026-05-27,La Pradera,norte,leche,50.8,litros,50634.0,ajuste manual,Diego
+2026-05-28,Monte Verde,oriente,yuca,114.39,kilos,251986.24,baja produccion,Luis
+2026-05-29,Monte Verde,sur,yuca,61.25,kilos,88961.69,baja produccion,Carlos
+2026-05-30,La Pradera,sur,yuca,235.71,kilos,201121.67,sin novedad,Sofia
+2026-05-31,La Pradera,oriente,huevos,64.84,unidades,132822.83,sin novedad,Carlos
+2026-06-01,Los Arrayanes,oriente,leche,57.31,litros,90466.23,ajuste manual,Diego
+2026-06-02,La Esperanza,occidente,yuca,218.55,kilos,396189.34,revision equipo,Carlos
+2026-06-03,Santa Clara,oriente,huevos,144.17,unidades,238002.39,lluvia,Ana
+2026-06-04,Monte Verde,norte,leche,34.65,litros,34447.32,alta demanda,Ana
+2026-06-05,La Pradera,norte,yuca,174.18,kilos,249364.28,lluvia,Ana
+2026-06-06,La Pradera,sur,maiz,317.33,kilos,289887.37,baja produccion,Diego
+2026-06-07,La Esperanza,sur,huevos,160.36,unidades,243745.72,dato revisado,Camila
+2026-06-08,Santa Clara,occidente,huevos,79.26,unidades,187756.27,revision equipo,Jorge
+2026-06-09,Monte Verde,occidente,yuca,65.72,kilos,81250.69,dato revisado,Carlos
+2026-06-10,Monte Verde,occidente,leche,28.02,litros,43234.85,ajuste manual,Jorge
+2026-06-11,La Pradera,sur,huevos,135.47,unidades,159418.47,dato revisado,Marta
+2026-06-12,Monte Verde,occidente,leche,49.07,litros,61683.32,dato revisado,Luis
+2026-06-13,El Progreso,norte,leche,43.68,litros,68499.48,baja produccion,Luis
+2026-06-14,La Esperanza,oriente,leche,66.98,litros,164283.05,revision equipo,Camila
+2026-06-15,Santa Clara,occidente,leche,28.01,litros,56764.78,ajuste manual,Diego
+2026-06-16,La Pradera,norte,leche,0,litros,0.0,sin novedad,Sofia
+2026-06-17,El Progreso,norte,maiz,176.39,kilos,319817.52,alta demanda,Luis
+2026-06-18,Santa Clara,sur,maiz,265.04,kilos,646528.29,lluvia,Jorge
+2026-06-19,La Esperanza,norte,huevos,185.24,unidades,324091.41,baja produccion,Ana
+2026-06-20,La Esperanza,occidente,huevos,82.06,unidades,71036.72,normal,Marta
+2026-06-21,Los Arrayanes,oriente,leche,62.81,litros,143274.27,alta demanda,Diego
+2026-06-22,La Esperanza,occidente,huevos,85.17,unidades,164991.34,lluvia,Diego
+2026-06-23,La Pradera,occidente,maiz,88.19,kilos,108157.07,baja produccion,Luis
+2026-06-24,La Esperanza,occidente,huevos,64.97,unidades,104304.93,dato revisado,Diego
+2026-06-25,Santa Clara,occidente,yuca,93.11,kilos,80989.39,baja produccion,Jorge
+2026-05-01,Los Arrayanes,sur,leche,75.45,litros,111055.44,sin novedad,Diego
+2026-05-02,La Pradera,occidente,huevos,61.9,unidades,118237.84,sin novedad,Diego
+2026-05-03,Los Arrayanes,sur,maiz,178.34,kilos,162628.54,dato revisado,Jorge
+2026-05-04,Monte Verde,occidente,leche,72.15,litros,80288.66,lluvia,Diego
+2026-05-05,La Pradera,norte,huevos,61.82,unidades,90529.62,revision equipo,Ana
+2026-05-06,Monte Verde,norte,yuca,0,kilos,0.0,ajuste manual,Camila
+2026-05-07,El Progreso,sur,leche,38.58,litros,42371.23,lluvia,Jorge
+2026-05-08,La Pradera,occidente,yuca,164.6,kilos,403768.15,baja produccion,Ana
+2026-05-09,Los Arrayanes,sur,huevos,153.14,unidades,247078.01,lluvia,Marta
+2026-05-10,La Esperanza,oriente,leche,37.71,litros,57679.53,normal,Jorge
+2026-05-11,El Progreso,norte,leche,41.13,litros,64402.43,sin novedad,Camila
+2026-05-12,Los Arrayanes,occidente,maiz,215.33,kilos,342587.37,normal,Ana
+2026-05-13,Los Arrayanes,sur,yuca,200.19,kilos,139240.04,revision equipo,Diego
+2026-05-14,Los Arrayanes,norte,maiz,113.46,kilos,282293.36,ajuste manual,Diego
+2026-05-15,La Esperanza,sur,yuca,245.33,kilos,283747.71,dato revisado,Sofia
+2026-05-16,Santa Clara,sur,maiz,172.66,kilos,330474.84,sin novedad,Ana
+2026-05-17,El Progreso,sur,yuca,83.07,kilos,81115.72,ajuste manual,Luis
+2026-05-18,Los Arrayanes,occidente,yuca,219.99,kilos,493967.52,normal,Marta
+2026-05-19,Santa Clara,occidente,yuca,59.27,kilos,74298.42,alta demanda,Carlos
+2026-05-20,Santa Clara,occidente,yuca,135.07,kilos,150434.04,normal,Ana
+2026-05-21,El Progreso,norte,maiz,272.18,kilos,424740.2,ajuste manual,Carlos
+2026-05-22,Los Arrayanes,norte,leche,65.97,litros,82835.38,normal,Sofia
+2026-05-23,Monte Verde,sur,leche,46.02,litros,74925.14,alta demanda,Carlos
+2026-05-24,La Esperanza,oriente,leche,56.71,litros,56401.3,sin novedad,Luis
+2026-05-25,La Esperanza,sur,leche,23.34,litros,28262.4,alta demanda,Ana
+2026-05-26,Santa Clara,sur,yuca,230.22,kilos,300914.61,dato revisado,Luis
+2026-05-27,Los Arrayanes,sur,huevos,146.81,unidades,304536.32,revision equipo,Ana
+2026-05-28,Monte Verde,occidente,huevos,164.23,unidades,196965.92,lluvia,Sofia
+2026-05-29,Santa Clara,sur,yuca,107.34,kilos,89787.16,alta demanda,Camila
+2026-05-30,Monte Verde,norte,yuca,51.34,kilos,124201.26,dato revisado,Luis
+2026-05-31,Santa Clara,oriente,leche,52.37,litros,89015.39,sin novedad,Carlos
+2026-06-01,La Pradera,sur,leche,73.94,litros,148923.64,normal,Camila
+2026-06-02,La Esperanza,norte,huevos,92.61,unidades,219430.94,lluvia,Marta
+2026-06-03,El Progreso,norte,leche,66.7,litros,52101.04,alta demanda,Carlos
+2026-06-04,El Progreso,norte,maiz,204.73,kilos,379357.55,ajuste manual,Marta
+2026-06-05,Los Arrayanes,sur,maiz,96.42,kilos,105786.88,revision equipo,Camila
+2026-06-06,El Progreso,norte,huevos,146.38,unidades,319041.01,revision equipo,Marta
+2026-06-07,El Progreso,oriente,huevos,68.78,unidades,130187.3,dato revisado,Camila
+2026-06-08,La Esperanza,sur,huevos,189.14,unidades,229340.01,normal,Camila
+2026-06-09,Santa Clara,norte,leche,62.25,litros,133570.42,baja produccion,Ana
+2026-06-10,El Progreso,sur,maiz,281.17,kilos,333476.58,sin novedad,Camila
+2026-06-11,Santa Clara,sur,maiz,261.09,kilos,174253.53,baja produccion,Ana
+2026-06-12,El Progreso,sur,yuca,133.03,kilos,171480.96,lluvia,Camila
+2026-06-13,Monte Verde,sur,maiz,89.61,kilos,218617.48,alta demanda,Carlos
+2026-06-14,La Esperanza,sur,maiz,216.32,kilos,302655.74,revision equipo,Camila
+2026-06-15,Los Arrayanes,sur,yuca,207.69,kilos,182840.74,baja produccion,Diego
+2026-06-16,Monte Verde,sur,maiz,156.79,kilos,241188.57,ajuste manual,Ana
+2026-06-17,Monte Verde,occidente,yuca,91.36,kilos,221763.14,baja produccion,Jorge
+2026-06-18,La Pradera,norte,maiz,157.05,kilos,335309.16,baja produccion,Luis
+2026-06-19,La Esperanza,occidente,maiz,98.07,kilos,71111.26,normal,Diego
+2026-06-20,La Pradera,oriente,yuca,105.69,kilos,204518.1,lluvia,Carlos
+2026-06-21,Monte Verde,sur,huevos,92.58,unidades,162193.96,alta demanda,Camila
+2026-06-22,Monte Verde,oriente,leche,39.91,litros,83614.01,sin novedad,Jorge
+2026-06-23,La Esperanza,occidente,maiz,124.06,kilos,152923.07,dato revisado,Luis
+2026-06-24,Los Arrayanes,occidente,leche,33.16,litros,81760.51,ajuste manual,Camila
+2026-06-25,Santa Clara,norte,yuca,122.57,kilos,200928.77,lluvia,Jorge
+2026-05-01,Santa Clara,sur,maiz,186.58,kilos,451400.77,alta demanda,Camila
+2026-05-02,La Pradera,norte,maiz,317.96,kilos,395029.0,dato revisado,Sofia
+2026-05-03,El Progreso,oriente,leche,84.51,litros,190716.59,dato revisado,Luis
+2026-05-04,La Pradera,occidente,yuca,139.37,kilos,335469.06,normal,Carlos
+2026-05-05,El Progreso,occidente,yuca,164.14,kilos,154360.14,lluvia,Camila
+2026-05-06,La Pradera,norte,maiz,97.74,kilos,109789.31,dato revisado,Marta
+2026-05-07,El Progreso,occidente,maiz,188.2,kilos,207687.94,revision equipo,Jorge
+2026-05-08,Los Arrayanes,sur,leche,35.14,litros,87820.49,dato revisado,Diego
+2026-05-09,La Pradera,norte,huevos,160.14,unidades,287304.97,sin novedad,Jorge
+2026-05-10,Santa Clara,oriente,yuca,156.1,kilos,135413.14,dato revisado,Luis
+2026-05-11,Los Arrayanes,oriente,leche,36.38,litros,34871.94,normal,Ana
+2026-05-12,Monte Verde,norte,maiz,283.56,kilos,633619.95,normal,Luis
+2026-05-13,El Progreso,sur,leche,38.56,litros,54447.22,revision equipo,Jorge
+2026-05-14,La Pradera,norte,maiz,127.81,kilos,192219.63,ajuste manual,Ana
+2026-05-15,La Pradera,norte,maiz,146.57,kilos,254444.98,alta demanda,Marta
+2026-05-16,Monte Verde,norte,huevos,126.19,unidades,135638.82,revision equipo,Camila
+2026-05-17,Los Arrayanes,oriente,leche,49.54,litros,111630.62,sin novedad,Carlos
+2026-05-18,Monte Verde,norte,leche,52.59,litros,85017.71,ajuste manual,Carlos
+2026-05-19,El Progreso,oriente,huevos,160.39,unidades,368662.5,sin novedad,Ana
+2026-05-20,Monte Verde,sur,maiz,124.48,kilos,168555.72,revision equipo,Luis
+2026-05-21,Monte Verde,sur,maiz,299.33,kilos,445590.49,revision equipo,Ana
+2026-05-22,Santa Clara,norte,huevos,90.21,unidades,108015.17,baja produccion,Jorge
+2026-05-23,Los Arrayanes,sur,leche,81.03,litros,76841.31,ajuste manual,Diego
+2026-05-24,Los Arrayanes,sur,leche,55.09,litros,37102.45,sin novedad,Luis
+2026-05-25,La Esperanza,norte,leche,67.27,litros,81685.87,sin novedad,Carlos
+2026-05-26,Los Arrayanes,oriente,huevos,65.77,unidades,141420.99,alta demanda,Jorge
+2026-05-27,Monte Verde,oriente,maiz,184.04,kilos,151036.27,normal,Carlos
+2026-05-28,Los Arrayanes,oriente,huevos,116.88,unidades,288542.51,baja produccion,Camila
+2026-05-29,El Progreso,occidente,leche,57.26,litros,89940.74,sin novedad,Ana
+2026-05-30,Monte Verde,occidente,maiz,320.49,kilos,743405.17,normal,Sofia
+2026-05-31,La Esperanza,oriente,maiz,239.1,kilos,479214.39,alta demanda,Luis
+2026-06-01,Monte Verde,sur,leche,63.4,litros,100569.91,baja produccion,Sofia
+2026-06-02,Monte Verde,norte,leche,49.47,litros,119562.3,sin novedad,Diego
+2026-06-03,Santa Clara,occidente,huevos,62.44,unidades,71699.74,normal,Diego
+2026-06-04,El Progreso,norte,leche,69.21,litros,158180.18,sin novedad,Carlos
+2026-06-05,El Progreso,sur,leche,22.23,litros,23108.98,normal,Luis
+2026-06-06,La Esperanza,oriente,huevos,75.63,unidades,65717.0,baja produccion,Jorge
+2026-06-07,Monte Verde,occidente,leche,30.06,litros,31846.26,normal,Carlos
+2026-06-08,Santa Clara,occidente,huevos,43.19,unidades,67048.82,ajuste manual,Sofia
+2026-06-09,Santa Clara,occidente,leche,0,litros,0.0,lluvia,Sofia
+2026-06-10,Monte Verde,sur,leche,42.44,litros,79366.54,revision equipo,Diego
+2026-06-11,La Esperanza,sur,leche,35.23,litros,25546.47,dato revisado,Carlos
+2026-06-12,La Pradera,occidente,huevos,163.63,unidades,336889.22,baja produccion,Camila
+2026-06-13,El Progreso,sur,yuca,212.88,kilos,315519.38,alta demanda,Luis
+2026-06-14,Monte Verde,norte,leche,0,litros,0.0,alta demanda,Diego
+2026-06-15,El Progreso,oriente,leche,73.68,litros,93251.5,dato revisado,Luis
+2026-06-16,Monte Verde,sur,leche,33.32,litros,61647.55,revision equipo,Diego
+2026-06-17,El Progreso,occidente,leche,72.96,litros,100721.29,revision equipo,Sofia
+2026-06-18,La Esperanza,occidente,leche,76.84,litros,186132.62,normal,Carlos
+2026-06-19,El Progreso,sur,yuca,127.22,kilos,106621.87,sin novedad,Carlos
+2026-06-20,La Esperanza,sur,leche,37.75,litros,65070.78,sin novedad,Luis
+2026-06-21,Monte Verde,oriente,maiz,101.48,kilos,174451.51,lluvia,Diego
+2026-06-22,El Progreso,norte,huevos,122.82,unidades,159583.33,revision equipo,Marta
+2026-06-23,La Esperanza,norte,yuca,100.17,kilos,169712.76,revision equipo,Luis
+2026-06-24,La Pradera,occidente,yuca,154.2,kilos,166378.68,alta demanda,Luis
+2026-06-25,Los Arrayanes,norte,yuca,173.51,kilos,143264.87,sin novedad,Carlos
+2026-05-01,Santa Clara,occidente,leche,44.04,litros,88749.11,lluvia,Luis
+2026-05-02,El Progreso,sur,yuca,156.34,kilos,200460.64,alta demanda,Camila
+2026-05-03,La Esperanza,occidente,leche,83.81,litros,176375.19,dato revisado,Carlos
+2026-05-04,Monte Verde,occidente,yuca,90.76,kilos,165805.11,revision equipo,Diego
+2026-05-05,Los Arrayanes,norte,leche,52.66,litros,90207.33,revision equipo,Jorge
+2026-05-06,Los Arrayanes,occidente,maiz,171.97,kilos,352626.23,alta demanda,Diego
+2026-05-07,Monte Verde,oriente,maiz,306.6,kilos,334701.34,ajuste manual,Luis
+2026-05-08,Los Arrayanes,norte,leche,51.4,litros,51555.98,revision equipo,Ana
+2026-05-09,Monte Verde,oriente,huevos,68.57,unidades,153667.59,lluvia,Ana
+2026-05-10,La Esperanza,sur,yuca,0,kilos,0.0,normal,Luis
+2026-05-11,La Pradera,occidente,huevos,50.33,unidades,120757.01,alta demanda,Sofia
+2026-05-12,Santa Clara,oriente,maiz,170.51,kilos,148976.33,revision equipo,Marta
+2026-05-13,Santa Clara,norte,leche,22.11,litros,20715.52,alta demanda,Ana
+2026-05-14,Santa Clara,norte,yuca,0,kilos,0.0,dato revisado,Luis
+2026-05-15,Los Arrayanes,norte,maiz,152.05,kilos,254740.3,alta demanda,Ana
+2026-05-16,Los Arrayanes,sur,yuca,130.89,kilos,249573.2,normal,Carlos
+2026-05-17,La Esperanza,sur,huevos,41.64,unidades,40183.09,ajuste manual,Marta
+2026-05-18,La Pradera,oriente,yuca,111.93,kilos,133278.76,ajuste manual,Jorge
+2026-05-19,El Progreso,sur,yuca,54.92,kilos,49720.43,revision equipo,Luis
+2026-05-20,La Pradera,norte,yuca,135.06,kilos,293195.99,lluvia,Luis
+2026-05-21,La Esperanza,occidente,yuca,150.52,kilos,221629.65,alta demanda,Carlos
+2026-05-22,La Pradera,occidente,leche,49.91,litros,55120.23,sin novedad,Carlos
+2026-05-23,La Esperanza,sur,leche,65.99,litros,160777.32,ajuste manual,Marta
+2026-05-24,El Progreso,occidente,leche,28.78,litros,19400.92,alta demanda,Ana
+2026-05-25,Monte Verde,occidente,leche,83.49,litros,181485.41,revision equipo,Jorge
+2026-05-26,El Progreso,sur,yuca,213.46,kilos,361594.62,dato revisado,Luis
+2026-05-27,El Progreso,oriente,huevos,178.57,unidades,434737.91,dato revisado,Sofia
+2026-05-28,Los Arrayanes,norte,huevos,164.28,unidades,268263.52,revision equipo,Jorge
+2026-05-29,La Pradera,oriente,leche,61.75,litros,142094.61,baja produccion,Marta
+2026-05-30,Los Arrayanes,oriente,maiz,317.12,kilos,664541.46,baja produccion,Marta
+2026-05-31,Los Arrayanes,occidente,yuca,216.97,kilos,365194.88,dato revisado,Luis
+2026-06-01,El Progreso,norte,maiz,0,kilos,0.0,lluvia,Sofia
+2026-06-02,El Progreso,oriente,yuca,128.23,kilos,245520.42,ajuste manual,Camila
+2026-06-03,El Progreso,norte,yuca,153.84,kilos,353093.27,sin novedad,Ana
+2026-06-04,Los Arrayanes,norte,huevos,105.87,unidades,137256.32,normal,Jorge
+2026-06-05,El Progreso,norte,leche,66.95,litros,116483.81,revision equipo,Carlos
+2026-06-06,La Esperanza,occidente,maiz,175.54,kilos,186620.55,sin novedad,Jorge
+2026-06-07,Los Arrayanes,oriente,huevos,97.01,unidades,108033.8,baja produccion,Ana
+2026-06-08,Los Arrayanes,oriente,huevos,55.67,unidades,108500.32,alta demanda,Carlos
+2026-06-09,Monte Verde,norte,huevos,80.06,unidades,122735.02,alta demanda,Camila
+2026-06-10,La Pradera,occidente,yuca,71.63,kilos,159803.42,revision equipo,Carlos
+2026-06-11,La Esperanza,sur,maiz,320.18,kilos,497101.2,lluvia,Carlos
+2026-06-12,Los Arrayanes,oriente,huevos,108.31,unidades,267854.61,baja produccion,Camila
+2026-06-13,Los Arrayanes,occidente,yuca,179.58,kilos,250381.89,normal,Carlos
+2026-06-14,Santa Clara,occidente,huevos,170.27,unidades,161557.24,revision equipo,Camila
+2026-06-15,La Pradera,occidente,yuca,110.6,kilos,112811.96,ajuste manual,Diego
+2026-06-16,Los Arrayanes,norte,maiz,80.42,kilos,160188.95,dato revisado,Diego
+2026-06-17,El Progreso,norte,huevos,129.64,unidades,180913.7,lluvia,Ana
+2026-06-18,La Esperanza,oriente,yuca,92.83,kilos,117930.86,alta demanda,Ana
+2026-06-19,Santa Clara,oriente,huevos,137.6,unidades,253726.16,lluvia,Ana
+2026-06-20,Los Arrayanes,sur,maiz,98.32,kilos,230440.05,alta demanda,Diego
+2026-06-21,Monte Verde,oriente,maiz,275.58,kilos,662640.74,dato revisado,Jorge
+2026-06-22,Monte Verde,oriente,maiz,102.43,kilos,170454.59,normal,Marta
+2026-06-23,El Progreso,oriente,yuca,92.51,kilos,114587.23,baja produccion,Diego
+2026-06-24,Santa Clara,norte,huevos,90.57,unidades,160306.28,lluvia,Luis
+2026-06-25,Monte Verde,sur,yuca,67.55,kilos,44952.3,sin novedad,Carlos
+2026-05-01,El Progreso,occidente,maiz,306.51,kilos,352443.47,dato revisado,Diego
+2026-05-02,El Progreso,sur,maiz,320.84,kilos,712145.44,alta demanda,Jorge
+2026-05-03,La Esperanza,oriente,leche,63.35,litros,57654.85,lluvia,Carlos
+2026-05-04,La Pradera,sur,leche,48.72,litros,60557.67,dato revisado,Luis
+2026-05-05,La Esperanza,sur,leche,22.4,litros,15390.46,normal,Sofia
+2026-05-06,La Esperanza,oriente,yuca,70.17,kilos,171433.83,alta demanda,Diego
+2026-05-07,Santa Clara,occidente,yuca,220.71,kilos,415909.13,lluvia,Ana
+2026-05-08,Monte Verde,oriente,huevos,43.02,unidades,106785.1,revision equipo,Jorge
+2026-05-09,La Pradera,norte,huevos,36.4,unidades,45000.5,alta demanda,Ana
+2026-05-10,Santa Clara,oriente,huevos,79.35,unidades,141227.25,alta demanda,Marta
+2026-05-11,La Esperanza,occidente,huevos,157.21,unidades,324462.52,normal,Luis
+2026-05-12,El Progreso,norte,huevos,72.64,unidades,142190.63,baja produccion,Luis
+2026-05-13,Los Arrayanes,norte,maiz,0,kilos,0.0,baja produccion,Camila
+2026-05-14,La Pradera,occidente,maiz,235.1,kilos,498144.49,baja produccion,Carlos
+2026-05-15,Los Arrayanes,sur,maiz,161.97,kilos,272036.35,ajuste manual,Ana
+2026-05-16,Monte Verde,sur,huevos,113.24,unidades,206451.98,normal,Sofia
+2026-05-17,La Esperanza,occidente,maiz,280.24,kilos,419483.24,baja produccion,Sofia
+2026-05-18,La Esperanza,norte,yuca,137.78,kilos,156465.08,ajuste manual,Camila
+2026-05-19,Monte Verde,sur,huevos,0,unidades,0.0,dato revisado,Diego
+2026-05-20,Los Arrayanes,oriente,huevos,61.97,unidades,72256.01,normal,Luis
+2026-05-21,Monte Verde,oriente,leche,38.11,litros,71282.26,revision equipo,Carlos
+2026-05-22,Santa Clara,occidente,leche,65.92,litros,84128.37,lluvia,Luis
+2026-05-23,Los Arrayanes,norte,yuca,101.81,kilos,127175.7,normal,Ana
+2026-05-24,El Progreso,sur,huevos,126.6,unidades,182060.84,normal,Camila
+2026-05-25,El Progreso,occidente,maiz,138.7,kilos,289273.88,baja produccion,Camila
+2026-05-26,Monte Verde,oriente,leche,0,litros,0.0,sin novedad,Ana
+2026-05-27,La Pradera,norte,maiz,211.28,kilos,213624.35,lluvia,Jorge
+2026-05-28,El Progreso,norte,maiz,210.66,kilos,402366.08,baja produccion,Camila
+2026-05-29,El Progreso,sur,huevos,34.73,unidades,71772.32,lluvia,Luis
+2026-05-30,Monte Verde,occidente,huevos,59.87,unidades,128113.13,ajuste manual,Diego
+2026-05-31,Santa Clara,oriente,maiz,316.39,kilos,676071.93,revision equipo,Ana
+2026-06-01,El Progreso,sur,maiz,280.57,kilos,556299.16,lluvia,Luis
+2026-06-02,Santa Clara,occidente,maiz,121.14,kilos,282756.88,revision equipo,Jorge
+2026-06-03,Monte Verde,norte,huevos,145.56,unidades,363265.39,baja produccion,Camila
+2026-06-04,La Pradera,oriente,huevos,156.48,unidades,371543.22,sin novedad,Sofia
+2026-06-05,La Esperanza,occidente,maiz,128.12,kilos,224387.33,baja produccion,Sofia
+2026-06-06,El Progreso,norte,yuca,156.44,kilos,239840.03,alta demanda,Ana
+2026-06-07,La Pradera,norte,maiz,226.47,kilos,537002.27,alta demanda,Diego
+2026-06-08,Santa Clara,occidente,huevos,151.3,unidades,154062.44,ajuste manual,Camila
+2026-06-09,La Esperanza,oriente,maiz,83.17,kilos,146026.55,normal,Marta
+2026-06-10,La Pradera,occidente,maiz,275.98,kilos,242608.93,ajuste manual,Sofia
+2026-06-11,Los Arrayanes,oriente,maiz,237.54,kilos,185797.5,lluvia,Diego
+2026-06-12,La Pradera,norte,yuca,254.95,kilos,532242.62,sin novedad,Carlos
+2026-06-13,La Esperanza,oriente,huevos,103.03,unidades,128584.84,lluvia,Camila
+2026-06-14,El Progreso,occidente,maiz,183.54,kilos,178717.16,sin novedad,Diego
+2026-06-15,El Progreso,oriente,leche,59.14,litros,66319.19,sin novedad,Luis
+2026-06-16,Santa Clara,occidente,leche,47.54,litros,112144.87,revision equipo,Ana
+2026-06-17,El Progreso,norte,leche,58.46,litros,142070.78,lluvia,Camila
+2026-06-18,Los Arrayanes,occidente,yuca,108.76,kilos,209321.03,dato revisado,Diego
+2026-06-19,Monte Verde,oriente,maiz,81.01,kilos,180366.63,alta demanda,Diego
+2026-06-20,Los Arrayanes,oriente,huevos,92.09,unidades,73831.22,dato revisado,Luis
+2026-06-21,Santa Clara,norte,maiz,199.85,kilos,328584.21,revision equipo,Carlos
+2026-06-22,Santa Clara,oriente,leche,27.62,litros,59250.01,lluvia,Marta
+2026-06-23,La Esperanza,norte,leche,30.15,litros,23187.4,dato revisado,Diego
+2026-06-24,La Pradera,oriente,huevos,40.05,unidades,40015.13,lluvia,Jorge
+2026-06-25,La Esperanza,sur,huevos,139.16,unidades,241371.23,revision equipo,Luis

@@ -1,0 +1,56 @@
+fecha,finca,zona,producto,cantidad_producida,unidad,costo_estimado,observacion,responsable
+2026-05-27,El Progreso,norte,huevos,0.0,unidades,0.0,baja produccion,Jorge
+2026-06-08,El Progreso,oriente,leche,0.0,litros,0.0,lluvia,Sofia
+2026-06-12,La Esperanza,norte,huevos,0.0,unidades,0.0,revision equipo,Sofia
+2026-06-17,El Progreso,occidente,leche,0.0,litros,0.0,ajuste manual,Sofia
+2026-06-19,Santa Clara,sur,yuca,0.0,kilos,0.0,alta demanda,Diego
+2026-06-21,La Esperanza,sur,huevos,0.0,unidades,0.0,baja produccion,Ana
+2026-05-04,El Progreso,sur,huevos,0.0,unidades,0.0,sin novedad,Marta
+2026-05-21,El Progreso,norte,leche,0.0,litros,0.0,dato revisado,Carlos
+2026-06-04,La Pradera,oriente,leche,0.0,litros,0.0,normal,Jorge
+2026-05-08,El Progreso,occidente,huevos,0.0,unidades,0.0,lluvia,Ana
+2026-05-11,El Progreso,occidente,leche,0.0,litros,0.0,normal,Ana
+2026-05-19,La Pradera,sur,huevos,0.0,unidades,0.0,ajuste manual,Camila
+2026-05-24,La Esperanza,occidente,leche,0.0,litros,0.0,lluvia,Luis
+2026-06-14,La Pradera,sur,maiz,0.0,kilos,0.0,alta demanda,Jorge
+2026-06-16,Santa Clara,norte,huevos,0.0,unidades,0.0,dato revisado,Camila
+2026-05-23,Santa Clara,oriente,huevos,0.0,unidades,0.0,baja produccion,Sofia
+2026-06-17,La Pradera,occidente,huevos,0.0,unidades,0.0,alta demanda,Marta
+2026-05-31,Santa Clara,norte,maiz,0.0,kilos,0.0,normal,Marta
+2026-06-04,La Pradera,sur,yuca,0.0,kilos,0.0,sin novedad,Sofia
+2026-06-11,Los Arrayanes,oriente,huevos,0.0,unidades,0.0,lluvia,Camila
+2026-05-12,El Progreso,oriente,leche,0.0,litros,0.0,normal,Luis
+2026-06-19,El Progreso,norte,leche,0.0,litros,0.0,dato revisado,Camila
+2026-05-02,El Progreso,norte,leche,0.0,litros,0.0,baja produccion,Ana
+2026-06-11,La Pradera,oriente,huevos,0.0,unidades,0.0,alta demanda,Diego
+2026-06-25,El Progreso,norte,huevos,0.0,unidades,0.0,ajuste manual,Diego
+2026-05-01,Santa Clara,occidente,leche,0.0,litros,0.0,lluvia,Luis
+2026-05-02,La Esperanza,norte,maiz,0.0,kilos,0.0,baja produccion,Luis
+2026-05-08,Santa Clara,oriente,leche,0.0,litros,0.0,alta demanda,Jorge
+2026-06-10,Monte Verde,sur,yuca,0.0,kilos,0.0,revision equipo,Jorge
+2026-06-19,La Esperanza,sur,yuca,0.0,kilos,0.0,sin novedad,Marta
+2026-05-19,Santa Clara,oriente,yuca,0.0,kilos,0.0,baja produccion,Camila
+2026-06-25,Los Arrayanes,occidente,leche,0.0,litros,0.0,ajuste manual,Carlos
+2026-05-14,La Pradera,oriente,yuca,0.0,kilos,0.0,baja produccion,Camila
+2026-05-22,La Esperanza,sur,yuca,0.0,kilos,0.0,sin novedad,Sofia
+2026-06-21,La Esperanza,occidente,huevos,0.0,unidades,0.0,revision equipo,Marta
+2026-06-04,Monte Verde,sur,huevos,0.0,unidades,0.0,lluvia,Camila
+2026-06-21,La Pradera,oriente,maiz,0.0,kilos,0.0,ajuste manual,Luis
+2026-05-01,La Esperanza,norte,maiz,0.0,kilos,0.0,lluvia,Luis
+2026-05-22,La Esperanza,occidente,yuca,0.0,kilos,0.0,normal,Carlos
+2026-06-24,La Pradera,oriente,leche,0.0,litros,0.0,baja produccion,Marta
+2026-06-25,El Progreso,sur,leche,0.0,litros,0.0,normal,Carlos
+2026-05-01,Monte Verde,occidente,leche,0.0,litros,0.0,dato revisado,Sofia
+2026-05-05,La Esperanza,norte,yuca,0.0,kilos,0.0,lluvia,Ana
+2026-05-08,La Esperanza,norte,leche,0.0,litros,0.0,sin novedad,Ana
+2026-05-19,Monte Verde,occidente,yuca,0.0,kilos,0.0,revision equipo,Marta
+2026-06-16,La Pradera,norte,leche,0.0,litros,0.0,sin novedad,Sofia
+2026-05-06,Monte Verde,norte,yuca,0.0,kilos,0.0,ajuste manual,Camila
+2026-06-09,Santa Clara,occidente,leche,0.0,litros,0.0,lluvia,Sofia
+2026-06-14,Monte Verde,norte,leche,0.0,litros,0.0,alta demanda,Diego
+2026-05-10,La Esperanza,sur,yuca,0.0,kilos,0.0,normal,Luis
+2026-05-14,Santa Clara,norte,yuca,0.0,kilos,0.0,dato revisado,Luis
+2026-06-01,El Progreso,norte,maiz,0.0,kilos,0.0,lluvia,Sofia
+2026-05-13,Los Arrayanes,norte,maiz,0.0,kilos,0.0,baja produccion,Camila
+2026-05-19,Monte Verde,sur,huevos,0.0,unidades,0.0,dato revisado,Diego
+2026-05-26,Monte Verde,oriente,leche,0.0,litros,0.0,sin novedad,Ana

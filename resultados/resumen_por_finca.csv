@@ -1,0 +1,25 @@
+finca,producto,unidad,total_produccion,promedio_produccion,registros
+Monte Verde,maiz,kilos,18486.85,198.78,93
+El Progreso,maiz,kilos,15542.98,201.86,77
+La Esperanza,maiz,kilos,12661.82,200.98,63
+El Progreso,yuca,kilos,11738.62,156.51,75
+Los Arrayanes,maiz,kilos,11711.32,195.19,60
+La Pradera,maiz,kilos,11680.37,182.51,64
+Los Arrayanes,yuca,kilos,11455.51,156.92,73
+Santa Clara,maiz,kilos,11162.78,202.96,55
+Monte Verde,yuca,kilos,11068.75,133.36,83
+Santa Clara,yuca,kilos,9872.2,145.18,68
+La Esperanza,yuca,kilos,8996.15,134.27,67
+La Esperanza,huevos,unidades,8249.67,107.14,77
+Los Arrayanes,huevos,unidades,7613.39,108.76,70
+La Pradera,yuca,kilos,7593.94,140.63,54
+Monte Verde,huevos,unidades,6899.95,104.54,66
+La Pradera,huevos,unidades,6516.7,100.26,65
+Santa Clara,huevos,unidades,6513.06,100.2,65
+El Progreso,huevos,unidades,5961.27,106.45,56
+La Esperanza,leche,litros,4616.24,51.87,89
+Monte Verde,leche,litros,4058.44,50.73,80
+Santa Clara,leche,litros,3575.33,50.36,71
+El Progreso,leche,litros,3520.53,45.14,78
+La Pradera,leche,litros,3379.4,49.7,68
+Los Arrayanes,leche,litros,3339.81,53.01,63

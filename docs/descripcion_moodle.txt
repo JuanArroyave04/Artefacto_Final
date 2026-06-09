@@ -1,0 +1,7 @@
+Semana 16: Artefacto del entorno - entrega final, reflexion y transferencia
+
+En esta actividad el estudiante debe entregar un proyecto final organizado, ejecutable y documentado. El proyecto incluye datos, scripts, reporte, grafico, evidencias, bitacora de mejoras y reflexion de transferencia.
+
+Entrega: archivo ZIP individual o grupal.
+
+Criterios: producto ejecutable, organizacion de archivos, README breve, evidencias de pruebas, mejoras aplicadas y coherencia con el problema contextual.

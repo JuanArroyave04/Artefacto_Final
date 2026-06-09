@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard entrega final - Semana 16</title>
+  <link rel="stylesheet" href="assets/dashboard.css">
+</head>
+<body style="--hero-image: url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=80')">
+  <section class="hero">
+    <div>
+      <span class="badge">Entrega final validada - Semana 16</span>
+      <h1>Analisis rural claro, verificable y listo para presentar.</h1>
+      <p>Artefacto final desarrollado por Juan Esteban Rendon Arroyave y Jeronimo Roman. Integra procesamiento de datos, evidencias, graficos, documentacion y mejora continua.</p>
+    </div>
+  </section>
+  <main>
+    <section class="metrics" aria-label="Metricas principales">
+      <article class="card"><span>Registros</span><strong>1680</strong><small>CSV validado</small></article>
+      <article class="card"><span>Produccion total</span><strong>206,215.1</strong><small>acumulado general</small></article>
+      <article class="card"><span>Costo estimado</span><strong>$325,173,881.97</strong><small>control operativo</small></article>
+      <article class="card"><span>Fincas</span><strong>6</strong><small>zonas rurales</small></article>
+    </section>
+
+    <section class="grid">
+      <article class="panel">
+        <h2>Resumen por finca y producto</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Finca</th><th>Producto</th><th>Unidad</th><th>Total</th><th>Promedio</th><th>Registros</th></tr></thead>
+            <tbody><tr><td>Monte Verde</td><td>maiz</td><td>kilos</td><td>18486.85</td><td>198.78</td><td>93</td></tr>
+<tr><td>El Progreso</td><td>maiz</td><td>kilos</td><td>15542.98</td><td>201.86</td><td>77</td></tr>
+<tr><td>La Esperanza</td><td>maiz</td><td>kilos</td><td>12661.82</td><td>200.98</td><td>63</td></tr>
+<tr><td>El Progreso</td><td>yuca</td><td>kilos</td><td>11738.62</td><td>156.51</td><td>75</td></tr>
+<tr><td>Los Arrayanes</td><td>maiz</td><td>kilos</td><td>11711.32</td><td>195.19</td><td>60</td></tr>
+<tr><td>La Pradera</td><td>maiz</td><td>kilos</td><td>11680.37</td><td>182.51</td><td>64</td></tr>
+<tr><td>Los Arrayanes</td><td>yuca</td><td>kilos</td><td>11455.51</td><td>156.92</td><td>73</td></tr>
+<tr><td>Santa Clara</td><td>maiz</td><td>kilos</td><td>11162.78</td><td>202.96</td><td>55</td></tr></tbody>
+          </table>
+        </div>
+      </article>
+      <aside class="panel">
+        <h2>Lectura tecnica</h2>
+        <p>La finca con mayor combinacion de produccion es <strong>Monte Verde</strong>, asociada al producto <strong>maiz</strong>. El producto con mayor acumulado general es <strong>maiz</strong>.</p>
+        <div class="timeline">
+          <div class="step"><strong>1. Entrada:</strong> data/produccion_final.csv</div>
+          <div class="step"><strong>2. Proceso:</strong> lectura, validacion, agrupacion y calculo.</div>
+          <div class="step"><strong>3. Salida:</strong> reporte, CSV, graficos y dashboard.</div>
+          <div class="step"><strong>4. Validacion:</strong> src/validar_entrega_final.py aprobado.</div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="grid">
+      <article class="panel chart">
+        <h2>Grafico principal</h2>
+        <img src="grafico_produccion.png" alt="Grafico de barras horizontal con la produccion total acumulada por finca">
+      </article>
+      <article class="panel chart">
+        <h2>Graficos complementarios</h2>
+        <img src="grafico_productos.png" alt="Grafico de barras con produccion total por producto">
+        <img src="grafico_zonas.png" alt="Grafico de barras con produccion total por zona">
+      </article>
+    </section>
+  </main>
+  <footer>
+    Imagen rural real de Unsplash. Entrega final preparada para Moodle con enfoque de reproducibilidad, documentacion y mejora continua.
+  </footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+REPORTE FINAL DE PRODUCCION RURAL - SEMANA 16
+================================================
+Estudiantes: Juan Esteban Rendon Arroyave y Jeronimo Roman
+Grupo: Manana
+Fecha de entrega: 2026-06-09
+
+1. Contexto
+Este artefacto final organiza y analiza registros de produccion rural para comunicar resultados tecnicos de forma clara.
+El proyecto lee un CSV, valida columnas, genera resumenes, crea evidencia de resultados y deja una version reproducible.
+
+2. Datos analizados
+Registros analizados: 1680
+Periodo de datos: 2026-05-01 a 2026-06-25
+Fincas registradas: 6
+Zonas registradas: 4
+Productos registrados: huevos, leche, maiz, yuca
+
+3. Resultado general
+Produccion total acumulada: 206215.08
+Costo total estimado: $325,173,881.97
+Registros enviados a revision: 55
+
+4. Mayor resultado por finca y producto
+Finca destacada: Monte Verde
+Producto destacado: maiz
+Unidad: kilos
+Total producido: 18486.85
+Promedio por registro: 198.78
+
+5. Producto con mayor acumulado
+Producto: maiz
+Unidad: kilos
+Total producido: 81246.12
+
+6. Zona con mayor produccion acumulada
+Zona: occidente
+Total producido: 53821.38
+
+7. Archivos generados
+- resultados/reporte_final.txt
+- resultados/resumen_por_finca.csv
+- resultados/resumen_por_producto.csv
+- resultados/resumen_por_zona.csv
+- resultados/registros_para_revision.csv
+- resultados/grafico_produccion.png
+- resultados/dashboard_entrega_final.html
+
+8. Conclusion tecnica
+La entrega final queda organizada, documentada y validada. Los resultados permiten comparar fincas, productos y zonas,
+ademas de demostrar mejora continua mediante evidencias, bitacora, retroalimentacion y validacion final.
